@@ -59,7 +59,25 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-230150-4",
+    "id": "feketegrof-60341-230149-4",
+    "npc": "Feketegróf",
+    "vendor": "Feketegróf",
+    "vendorNpcVnum": 60341,
+    "label": "Feketegróf • 230149",
+    "inputs": [
+      {
+        "itemId": 33029,
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "itemId": 230149,
+      "quantity": 10
+    },
+    "goldCost": 50000000
+  },
+  {
+    "id": "feketegrof-60341-230150-5",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -81,7 +99,7 @@ export const recipes: Recipe[] = [
     "goldCost": 50000000
   },
   {
-    "id": "feketegrof-60341-230150-5",
+    "id": "feketegrof-60341-230150-6",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -99,7 +117,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-230151-6",
+    "id": "feketegrof-60341-230151-7",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -121,7 +139,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-240188-7",
+    "id": "feketegrof-60341-240188-8",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -143,7 +161,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220040-8",
+    "id": "feketegrof-60341-220040-9",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -173,7 +191,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "feketegrof-60341-220039-9",
+    "id": "feketegrof-60341-220039-10",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -191,7 +209,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-10",
+    "id": "feketegrof-60341-220039-11",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -209,7 +227,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-11",
+    "id": "feketegrof-60341-220039-12",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -227,7 +245,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-12",
+    "id": "feketegrof-60341-220039-13",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -245,7 +263,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-13",
+    "id": "feketegrof-60341-220039-14",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -263,7 +281,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-14",
+    "id": "feketegrof-60341-220039-15",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -281,7 +299,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-15",
+    "id": "feketegrof-60341-220039-16",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -299,7 +317,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-16",
+    "id": "feketegrof-60341-220039-17",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -317,7 +335,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-17",
+    "id": "feketegrof-60341-220039-18",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -335,7 +353,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-18",
+    "id": "feketegrof-60341-220039-19",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -353,7 +371,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-19",
+    "id": "feketegrof-60341-220039-20",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -371,7 +389,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-20",
+    "id": "feketegrof-60341-220039-21",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -389,7 +407,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-21",
+    "id": "feketegrof-60341-220039-22",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -407,7 +425,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-22",
+    "id": "feketegrof-60341-220039-23",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -425,7 +443,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-23",
+    "id": "feketegrof-60341-220039-24",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -443,7 +461,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-24",
+    "id": "feketegrof-60341-220039-25",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -461,7 +479,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-25",
+    "id": "feketegrof-60341-220039-26",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -479,7 +497,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-26",
+    "id": "feketegrof-60341-220039-27",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -497,7 +515,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-27",
+    "id": "feketegrof-60341-220039-28",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -515,7 +533,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-28",
+    "id": "feketegrof-60341-220039-29",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -533,7 +551,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-29",
+    "id": "feketegrof-60341-220039-30",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -551,7 +569,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-30",
+    "id": "feketegrof-60341-220039-31",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -569,7 +587,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-31",
+    "id": "feketegrof-60341-220039-32",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -587,7 +605,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-32",
+    "id": "feketegrof-60341-220039-33",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -605,7 +623,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-33",
+    "id": "feketegrof-60341-220039-34",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -623,7 +641,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-34",
+    "id": "feketegrof-60341-220039-35",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -641,7 +659,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-35",
+    "id": "feketegrof-60341-220039-36",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -659,7 +677,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-36",
+    "id": "feketegrof-60341-220039-37",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -677,7 +695,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-37",
+    "id": "feketegrof-60341-220039-38",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -695,7 +713,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-38",
+    "id": "feketegrof-60341-220039-39",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -713,7 +731,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-39",
+    "id": "feketegrof-60341-220039-40",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -731,7 +749,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-40",
+    "id": "feketegrof-60341-220039-41",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -749,7 +767,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-220039-41",
+    "id": "feketegrof-60341-220039-42",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -767,7 +785,59 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "feketegrof-60341-30524-42",
+    "id": "feketegrof-60341-230152-43",
+    "npc": "Feketegróf",
+    "vendor": "Feketegróf",
+    "vendorNpcVnum": 60341,
+    "label": "Feketegróf • 230152",
+    "inputs": [
+      {
+        "itemId": 211188,
+        "quantity": 2
+      },
+      {
+        "itemId": 230140,
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "itemId": 230152,
+      "quantity": 1
+    },
+    "goldCost": 0
+  },
+  {
+    "id": "feketegrof-60341-240191-44",
+    "npc": "Feketegróf",
+    "vendor": "Feketegróf",
+    "vendorNpcVnum": 60341,
+    "label": "Feketegróf • 240191",
+    "inputs": [
+      {
+        "itemId": 240188,
+        "quantity": 5
+      },
+      {
+        "itemId": 230151,
+        "quantity": 5
+      },
+      {
+        "itemId": 230140,
+        "quantity": 10
+      },
+      {
+        "itemId": 240001,
+        "quantity": 3
+      }
+    ],
+    "output": {
+      "itemId": 240191,
+      "quantity": 1
+    },
+    "goldCost": 0
+  },
+  {
+    "id": "feketegrof-60341-30524-45",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -785,7 +855,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "feketegrof-60341-30525-43",
+    "id": "feketegrof-60341-30525-46",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -803,7 +873,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "feketegrof-60341-230000-44",
+    "id": "feketegrof-60341-230000-47",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -821,7 +891,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "feketegrof-60341-230141-45",
+    "id": "feketegrof-60341-230141-48",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -839,7 +909,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "feketegrof-60341-230142-46",
+    "id": "feketegrof-60341-230142-49",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -857,7 +927,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "feketegrof-60341-230143-47",
+    "id": "feketegrof-60341-230143-50",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -875,7 +945,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "feketegrof-60341-30179-48",
+    "id": "feketegrof-60341-30179-51",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -893,7 +963,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "feketegrof-60341-101031-49",
+    "id": "feketegrof-60341-101031-52",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -911,7 +981,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "feketegrof-60341-250005-50",
+    "id": "feketegrof-60341-250005-53",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -929,7 +999,7 @@ export const recipes: Recipe[] = [
     "goldCost": 1000000000
   },
   {
-    "id": "feketegrof-60341-250032-51",
+    "id": "feketegrof-60341-250032-54",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -955,7 +1025,7 @@ export const recipes: Recipe[] = [
     "goldCost": 5000000000
   },
   {
-    "id": "feketegrof-60341-105003-52",
+    "id": "feketegrof-60341-105003-55",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -981,7 +1051,7 @@ export const recipes: Recipe[] = [
     "goldCost": 5000000000
   },
   {
-    "id": "feketegrof-60341-230129-53",
+    "id": "feketegrof-60341-230129-56",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -1007,7 +1077,7 @@ export const recipes: Recipe[] = [
     "goldCost": 5000000000
   },
   {
-    "id": "feketegrof-60341-49001-54",
+    "id": "feketegrof-60341-49001-57",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -1033,7 +1103,7 @@ export const recipes: Recipe[] = [
     "goldCost": 5000000000
   },
   {
-    "id": "feketegrof-60341-230122-55",
+    "id": "feketegrof-60341-230122-58",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -1059,7 +1129,7 @@ export const recipes: Recipe[] = [
     "goldCost": 5000000000
   },
   {
-    "id": "feketegrof-60341-210139-56",
+    "id": "feketegrof-60341-210139-59",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -1089,7 +1159,7 @@ export const recipes: Recipe[] = [
     "goldCost": 5000000000
   },
   {
-    "id": "feketegrof-60341-210148-57",
+    "id": "feketegrof-60341-210148-60",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -1119,7 +1189,7 @@ export const recipes: Recipe[] = [
     "goldCost": 5000000000
   },
   {
-    "id": "feketegrof-60341-53250-58",
+    "id": "feketegrof-60341-53250-61",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -1145,7 +1215,7 @@ export const recipes: Recipe[] = [
     "goldCost": 5000000000
   },
   {
-    "id": "feketegrof-60341-210023-59",
+    "id": "feketegrof-60341-210023-62",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -1171,7 +1241,7 @@ export const recipes: Recipe[] = [
     "goldCost": 5000000000
   },
   {
-    "id": "feketegrof-60341-210146-60",
+    "id": "feketegrof-60341-210146-63",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -1201,7 +1271,7 @@ export const recipes: Recipe[] = [
     "goldCost": 5000000000
   },
   {
-    "id": "feketegrof-60341-210241-61",
+    "id": "feketegrof-60341-210241-64",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -1231,7 +1301,7 @@ export const recipes: Recipe[] = [
     "goldCost": 5000000000
   },
   {
-    "id": "feketegrof-60341-210020-62",
+    "id": "feketegrof-60341-210020-65",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -1257,7 +1327,7 @@ export const recipes: Recipe[] = [
     "goldCost": 50000000000
   },
   {
-    "id": "feketegrof-60341-210193-63",
+    "id": "feketegrof-60341-210193-66",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -1275,7 +1345,7 @@ export const recipes: Recipe[] = [
     "goldCost": 20000000000
   },
   {
-    "id": "feketegrof-60341-211169-64",
+    "id": "feketegrof-60341-211169-67",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -1293,7 +1363,7 @@ export const recipes: Recipe[] = [
     "goldCost": 20000000000
   },
   {
-    "id": "feketegrof-60341-210199-65",
+    "id": "feketegrof-60341-210199-68",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -1323,7 +1393,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000000
   },
   {
-    "id": "feketegrof-60341-210194-66",
+    "id": "feketegrof-60341-210194-69",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -1353,7 +1423,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000000
   },
   {
-    "id": "feketegrof-60341-211187-67",
+    "id": "feketegrof-60341-211187-70",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -1375,7 +1445,7 @@ export const recipes: Recipe[] = [
     "goldCost": 20000000000
   },
   {
-    "id": "feketegrof-60341-211189-68",
+    "id": "feketegrof-60341-211189-71",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -1397,7 +1467,7 @@ export const recipes: Recipe[] = [
     "goldCost": 20000000000
   },
   {
-    "id": "feketegrof-60341-211186-69",
+    "id": "feketegrof-60341-211186-72",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -1419,7 +1489,7 @@ export const recipes: Recipe[] = [
     "goldCost": 20000000000
   },
   {
-    "id": "feketegrof-60341-211146-70",
+    "id": "feketegrof-60341-211146-73",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -1441,43 +1511,7 @@ export const recipes: Recipe[] = [
     "goldCost": 20000000000
   },
   {
-    "id": "feketegrof-60341-210369-71",
-    "npc": "Feketegróf",
-    "vendor": "Feketegróf",
-    "vendorNpcVnum": 60341,
-    "label": "Feketegróf • 210369",
-    "inputs": [
-      {
-        "itemId": 230152,
-        "quantity": 1
-      }
-    ],
-    "output": {
-      "itemId": 210369,
-      "quantity": 1
-    },
-    "goldCost": 0
-  },
-  {
-    "id": "feketegrof-60341-210370-72",
-    "npc": "Feketegróf",
-    "vendor": "Feketegróf",
-    "vendorNpcVnum": 60341,
-    "label": "Feketegróf • 210370",
-    "inputs": [
-      {
-        "itemId": 230152,
-        "quantity": 1
-      }
-    ],
-    "output": {
-      "itemId": 210370,
-      "quantity": 1
-    },
-    "goldCost": 0
-  },
-  {
-    "id": "feketegrof-60341-210368-73",
+    "id": "feketegrof-60341-210368-74",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -1495,7 +1529,61 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "feketegrof-60341-210361-74",
+    "id": "feketegrof-60341-210367-75",
+    "npc": "Feketegróf",
+    "vendor": "Feketegróf",
+    "vendorNpcVnum": 60341,
+    "label": "Feketegróf • 210367",
+    "inputs": [
+      {
+        "itemId": 230152,
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "itemId": 210367,
+      "quantity": 1
+    },
+    "goldCost": 0
+  },
+  {
+    "id": "feketegrof-60341-210371-76",
+    "npc": "Feketegróf",
+    "vendor": "Feketegróf",
+    "vendorNpcVnum": 60341,
+    "label": "Feketegróf • 210371",
+    "inputs": [
+      {
+        "itemId": 230152,
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "itemId": 210371,
+      "quantity": 1
+    },
+    "goldCost": 0
+  },
+  {
+    "id": "feketegrof-60341-210365-77",
+    "npc": "Feketegróf",
+    "vendor": "Feketegróf",
+    "vendorNpcVnum": 60341,
+    "label": "Feketegróf • 210365",
+    "inputs": [
+      {
+        "itemId": 230152,
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "itemId": 210365,
+      "quantity": 1
+    },
+    "goldCost": 0
+  },
+  {
+    "id": "feketegrof-60341-210361-78",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -1517,61 +1605,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "feketegrof-60341-210371-75",
-    "npc": "Feketegróf",
-    "vendor": "Feketegróf",
-    "vendorNpcVnum": 60341,
-    "label": "Feketegróf • 210371",
-    "inputs": [
-      {
-        "itemId": 230152,
-        "quantity": 1
-      }
-    ],
-    "output": {
-      "itemId": 210371,
-      "quantity": 1
-    },
-    "goldCost": 0
-  },
-  {
-    "id": "feketegrof-60341-210365-76",
-    "npc": "Feketegróf",
-    "vendor": "Feketegróf",
-    "vendorNpcVnum": 60341,
-    "label": "Feketegróf • 210365",
-    "inputs": [
-      {
-        "itemId": 230152,
-        "quantity": 1
-      }
-    ],
-    "output": {
-      "itemId": 210365,
-      "quantity": 1
-    },
-    "goldCost": 0
-  },
-  {
-    "id": "feketegrof-60341-210367-77",
-    "npc": "Feketegróf",
-    "vendor": "Feketegróf",
-    "vendorNpcVnum": 60341,
-    "label": "Feketegróf • 210367",
-    "inputs": [
-      {
-        "itemId": 230152,
-        "quantity": 1
-      }
-    ],
-    "output": {
-      "itemId": 210367,
-      "quantity": 1
-    },
-    "goldCost": 0
-  },
-  {
-    "id": "feketegrof-60341-210366-78",
+    "id": "feketegrof-60341-210366-79",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -1589,7 +1623,25 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "feketegrof-60341-210363-79",
+    "id": "feketegrof-60341-210369-80",
+    "npc": "Feketegróf",
+    "vendor": "Feketegróf",
+    "vendorNpcVnum": 60341,
+    "label": "Feketegróf • 210369",
+    "inputs": [
+      {
+        "itemId": 230152,
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "itemId": 210369,
+      "quantity": 1
+    },
+    "goldCost": 0
+  },
+  {
+    "id": "feketegrof-60341-210363-81",
     "npc": "Feketegróf",
     "vendor": "Feketegróf",
     "vendorNpcVnum": 60341,
@@ -1606,6 +1658,24 @@ export const recipes: Recipe[] = [
     ],
     "output": {
       "itemId": 210363,
+      "quantity": 1
+    },
+    "goldCost": 0
+  },
+  {
+    "id": "feketegrof-60341-210370-82",
+    "npc": "Feketegróf",
+    "vendor": "Feketegróf",
+    "vendorNpcVnum": 60341,
+    "label": "Feketegróf • 210370",
+    "inputs": [
+      {
+        "itemId": 230152,
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "itemId": 210370,
       "quantity": 1
     },
     "goldCost": 0

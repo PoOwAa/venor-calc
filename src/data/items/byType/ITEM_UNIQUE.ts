@@ -280,7 +280,7 @@ export const ITEM_UNIQUEItems: Item[] = [
     "apply_value2": 0,
     "apply_type3": "APPLY_NONE",
     "apply_value3": 0,
-    "value0": 60,
+    "value0": 6000,
     "value1": 1,
     "value2": 0,
     "value3": 0,

@@ -342,6 +342,32 @@ export const recipes: Recipe[] = [
     "label": "Mészáros Arthúr • 230140",
     "inputs": [
       {
+        "itemId": 211170,
+        "quantity": 1
+      },
+      {
+        "itemId": 230029,
+        "quantity": 5
+      },
+      {
+        "itemId": 31113,
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "itemId": 230140,
+      "quantity": 400
+    },
+    "goldCost": 500000000
+  },
+  {
+    "id": "meszaros-arthur-60326-230140-17",
+    "npc": "Mészáros Arthúr",
+    "vendor": "Mészáros Arthúr",
+    "vendorNpcVnum": 60326,
+    "label": "Mészáros Arthúr • 230140",
+    "inputs": [
+      {
         "itemId": 210434,
         "quantity": 1
       },
@@ -365,7 +391,7 @@ export const recipes: Recipe[] = [
     "goldCost": 500000000
   },
   {
-    "id": "meszaros-arthur-60326-230032-17",
+    "id": "meszaros-arthur-60326-230032-18",
     "npc": "Mészáros Arthúr",
     "vendor": "Mészáros Arthúr",
     "vendorNpcVnum": 60326,
@@ -383,7 +409,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "meszaros-arthur-60326-27880-18",
+    "id": "meszaros-arthur-60326-27880-19",
     "npc": "Mészáros Arthúr",
     "vendor": "Mészáros Arthúr",
     "vendorNpcVnum": 60326,
@@ -401,7 +427,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "meszaros-arthur-60326-27867-19",
+    "id": "meszaros-arthur-60326-27867-20",
     "npc": "Mészáros Arthúr",
     "vendor": "Mészáros Arthúr",
     "vendorNpcVnum": 60326,
@@ -419,7 +445,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "meszaros-arthur-60326-27871-20",
+    "id": "meszaros-arthur-60326-27871-21",
     "npc": "Mészáros Arthúr",
     "vendor": "Mészáros Arthúr",
     "vendorNpcVnum": 60326,
@@ -437,7 +463,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "meszaros-arthur-60326-27881-21",
+    "id": "meszaros-arthur-60326-27881-22",
     "npc": "Mészáros Arthúr",
     "vendor": "Mészáros Arthúr",
     "vendorNpcVnum": 60326,
@@ -455,7 +481,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "meszaros-arthur-60326-27865-22",
+    "id": "meszaros-arthur-60326-27865-23",
     "npc": "Mészáros Arthúr",
     "vendor": "Mészáros Arthúr",
     "vendorNpcVnum": 60326,
@@ -473,7 +499,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "meszaros-arthur-60326-250031-23",
+    "id": "meszaros-arthur-60326-250031-24",
     "npc": "Mészáros Arthúr",
     "vendor": "Mészáros Arthúr",
     "vendorNpcVnum": 60326,
@@ -491,7 +517,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "meszaros-arthur-60326-240035-24",
+    "id": "meszaros-arthur-60326-240035-25",
     "npc": "Mészáros Arthúr",
     "vendor": "Mészáros Arthúr",
     "vendorNpcVnum": 60326,
@@ -509,7 +535,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "meszaros-arthur-60326-101031-25",
+    "id": "meszaros-arthur-60326-101031-26",
     "npc": "Mészáros Arthúr",
     "vendor": "Mészáros Arthúr",
     "vendorNpcVnum": 60326,
@@ -525,5 +551,27 @@ export const recipes: Recipe[] = [
       "quantity": 1
     },
     "goldCost": 100000000
+  },
+  {
+    "id": "meszaros-arthur-60326-240186-27",
+    "npc": "Mészáros Arthúr",
+    "vendor": "Mészáros Arthúr",
+    "vendorNpcVnum": 60326,
+    "label": "Mészáros Arthúr • 240186",
+    "inputs": [
+      {
+        "itemId": 230140,
+        "quantity": 30
+      },
+      {
+        "itemId": 101003,
+        "quantity": 3
+      }
+    ],
+    "output": {
+      "itemId": 240186,
+      "quantity": 1
+    },
+    "goldCost": 1000000000
   }
 ];

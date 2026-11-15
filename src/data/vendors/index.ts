@@ -7,6 +7,7 @@ import { recipes as vendorRecipes_baek_go_20018 } from "./baek-go-20018";
 import { recipes as vendorRecipes_deokbae_20015 } from "./deokbae-20015";
 import { recipes as vendorRecipes_elementalis_kereskedo_sotetseg_60037 } from "./elementalis-kereskedo-sotetseg-60037";
 import { recipes as vendorRecipes_elementalis_kereskedo_szel_60033 } from "./elementalis-kereskedo-szel-60033";
+import { recipes as vendorRecipes_elementalis_kereskedo_tuz_60034 } from "./elementalis-kereskedo-tuz-60034";
 import { recipes as vendorRecipes_elementalis_kereskedo_villam_60035 } from "./elementalis-kereskedo-villam-60035";
 import { recipes as vendorRecipes_esemeny_segito_9004 } from "./esemeny-segito-9004";
 import { recipes as vendorRecipes_fegyverkereskedo_9001 } from "./fegyverkereskedo-9001";
@@ -32,6 +33,7 @@ import { recipes as vendorRecipes_magikus_fegyverek_oktato_20344 } from "./magik
 import { recipes as vendorRecipes_mentalis_kuzdelem_oktato_20341 } from "./mentalis-kuzdelem-oktato-20341";
 import { recipes as vendorRecipes_meszaros_arthur_60326 } from "./meszaros-arthur-60326";
 import { recipes as vendorRecipes_sarkany_hatalom_oktato_20346 } from "./sarkany-hatalom-oktato-20346";
+import { recipes as vendorRecipes_sotet_dimenzio_ore_60291 } from "./sotet-dimenzio-ore-60291";
 import { recipes as vendorRecipes_termeszet_hercegnoje_60277 } from "./termeszet-hercegnoje-60277";
 import { recipes as vendorRecipes_testi_kuzdelem_oktato_20340 } from "./testi-kuzdelem-oktato-20340";
 import { recipes as vendorRecipes_theowahdan_60003 } from "./theowahdan-60003";
@@ -48,6 +50,7 @@ export const vendorRecipeGroups = [
   { vendorName: "Deokbae", vendorNpcVnum: 20015, recipes: vendorRecipes_deokbae_20015 },
   { vendorName: "Elementális kereskedő (Sötétség)", vendorNpcVnum: 60037, recipes: vendorRecipes_elementalis_kereskedo_sotetseg_60037 },
   { vendorName: "Elementális kereskedő (Szél)", vendorNpcVnum: 60033, recipes: vendorRecipes_elementalis_kereskedo_szel_60033 },
+  { vendorName: "Elementális kereskedő (Tűz)", vendorNpcVnum: 60034, recipes: vendorRecipes_elementalis_kereskedo_tuz_60034 },
   { vendorName: "Elementális kereskedő (Villám)", vendorNpcVnum: 60035, recipes: vendorRecipes_elementalis_kereskedo_villam_60035 },
   { vendorName: "Esemény segítő", vendorNpcVnum: 9004, recipes: vendorRecipes_esemeny_segito_9004 },
   { vendorName: "Fegyverkereskedő", vendorNpcVnum: 9001, recipes: vendorRecipes_fegyverkereskedo_9001 },
@@ -73,6 +76,7 @@ export const vendorRecipeGroups = [
   { vendorName: "Mentális küzdelem oktató", vendorNpcVnum: 20341, recipes: vendorRecipes_mentalis_kuzdelem_oktato_20341 },
   { vendorName: "Mészáros Arthúr", vendorNpcVnum: 60326, recipes: vendorRecipes_meszaros_arthur_60326 },
   { vendorName: "Sárkány hatalom oktató", vendorNpcVnum: 20346, recipes: vendorRecipes_sarkany_hatalom_oktato_20346 },
+  { vendorName: "Sötét dimenzió őre", vendorNpcVnum: 60291, recipes: vendorRecipes_sotet_dimenzio_ore_60291 },
   { vendorName: "Természet hercegnője", vendorNpcVnum: 60277, recipes: vendorRecipes_termeszet_hercegnoje_60277 },
   { vendorName: "Testi küzdelem oktató", vendorNpcVnum: 20340, recipes: vendorRecipes_testi_kuzdelem_oktato_20340 },
   { vendorName: "Theowahdan", vendorNpcVnum: 60003, recipes: vendorRecipes_theowahdan_60003 },
