@@ -308,5 +308,77 @@ export const recipes: Recipe[] = [
       "quantity": 1
     },
     "goldCost": 10000000
+  },
+  {
+    "id": "kohok-kovacsa-60264-39075-18",
+    "npc": "Kohók kovácsa",
+    "vendor": "Kohók kovácsa",
+    "vendorNpcVnum": 60264,
+    "label": "Kohók kovácsa • 39075",
+    "inputs": [
+      {
+        "itemId": 50635,
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "itemId": 39075,
+      "quantity": 2
+    },
+    "goldCost": 10000000
+  },
+  {
+    "id": "kohok-kovacsa-60264-39075-19",
+    "npc": "Kohók kovácsa",
+    "vendor": "Kohók kovácsa",
+    "vendorNpcVnum": 60264,
+    "label": "Kohók kovácsa • 39075",
+    "inputs": [
+      {
+        "itemId": 50636,
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "itemId": 39075,
+      "quantity": 2
+    },
+    "goldCost": 10000000
+  },
+  {
+    "id": "kohok-kovacsa-60264-39075-20",
+    "npc": "Kohók kovácsa",
+    "vendor": "Kohók kovácsa",
+    "vendorNpcVnum": 60264,
+    "label": "Kohók kovácsa • 39075",
+    "inputs": [
+      {
+        "itemId": 50637,
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "itemId": 39075,
+      "quantity": 2
+    },
+    "goldCost": 10000000
+  },
+  {
+    "id": "kohok-kovacsa-60264-39075-21",
+    "npc": "Kohók kovácsa",
+    "vendor": "Kohók kovácsa",
+    "vendorNpcVnum": 60264,
+    "label": "Kohók kovácsa • 39075",
+    "inputs": [
+      {
+        "itemId": 50638,
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "itemId": 39075,
+      "quantity": 2
+    },
+    "goldCost": 10000000
   }
 ];

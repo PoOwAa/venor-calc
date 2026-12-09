@@ -1173,5 +1173,27 @@ export const recipes: Recipe[] = [
       "quantity": 1
     },
     "goldCost": 100000000
+  },
+  {
+    "id": "kovacs-20016-18080-58",
+    "npc": "Kovács",
+    "vendor": "Kovács",
+    "vendorNpcVnum": 20016,
+    "label": "Kovács • 18080",
+    "inputs": [
+      {
+        "itemId": 30550,
+        "quantity": 10
+      },
+      {
+        "itemId": 30618,
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "itemId": 18080,
+      "quantity": 1
+    },
+    "goldCost": 2500000000
   }
 ];

@@ -757,7 +757,33 @@ export const recipes: Recipe[] = [
     "goldCost": 15000000000
   },
   {
-    "id": "baek-go-20018-101018-38",
+    "id": "baek-go-20018-105022-38",
+    "npc": "Baek-Go",
+    "vendor": "Baek-Go",
+    "vendorNpcVnum": 20018,
+    "label": "Baek-Go • 105022",
+    "inputs": [
+      {
+        "itemId": 105004,
+        "quantity": 5
+      },
+      {
+        "itemId": 105017,
+        "quantity": 1
+      },
+      {
+        "itemId": 39075,
+        "quantity": 1000
+      }
+    ],
+    "output": {
+      "itemId": 105022,
+      "quantity": 1
+    },
+    "goldCost": 5000000000
+  },
+  {
+    "id": "baek-go-20018-101018-39",
     "npc": "Baek-Go",
     "vendor": "Baek-Go",
     "vendorNpcVnum": 20018,
@@ -787,7 +813,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "baek-go-20018-101019-39",
+    "id": "baek-go-20018-101019-40",
     "npc": "Baek-Go",
     "vendor": "Baek-Go",
     "vendorNpcVnum": 20018,
@@ -817,7 +843,7 @@ export const recipes: Recipe[] = [
     "goldCost": 2000000000
   },
   {
-    "id": "baek-go-20018-101020-40",
+    "id": "baek-go-20018-101020-41",
     "npc": "Baek-Go",
     "vendor": "Baek-Go",
     "vendorNpcVnum": 20018,
@@ -847,7 +873,7 @@ export const recipes: Recipe[] = [
     "goldCost": 2000000000
   },
   {
-    "id": "baek-go-20018-250030-41",
+    "id": "baek-go-20018-250030-42",
     "npc": "Baek-Go",
     "vendor": "Baek-Go",
     "vendorNpcVnum": 20018,
@@ -865,7 +891,7 @@ export const recipes: Recipe[] = [
     "goldCost": 20000000
   },
   {
-    "id": "baek-go-20018-71181-42",
+    "id": "baek-go-20018-71181-43",
     "npc": "Baek-Go",
     "vendor": "Baek-Go",
     "vendorNpcVnum": 20018,
@@ -887,7 +913,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "baek-go-20018-240015-43",
+    "id": "baek-go-20018-240015-44",
     "npc": "Baek-Go",
     "vendor": "Baek-Go",
     "vendorNpcVnum": 20018,
@@ -909,7 +935,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "baek-go-20018-240016-44",
+    "id": "baek-go-20018-240016-45",
     "npc": "Baek-Go",
     "vendor": "Baek-Go",
     "vendorNpcVnum": 20018,
@@ -931,7 +957,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "baek-go-20018-240017-45",
+    "id": "baek-go-20018-240017-46",
     "npc": "Baek-Go",
     "vendor": "Baek-Go",
     "vendorNpcVnum": 20018,
@@ -953,7 +979,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "baek-go-20018-240118-46",
+    "id": "baek-go-20018-240118-47",
     "npc": "Baek-Go",
     "vendor": "Baek-Go",
     "vendorNpcVnum": 20018,

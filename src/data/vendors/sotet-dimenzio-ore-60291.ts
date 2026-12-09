@@ -163,7 +163,7 @@ export const recipes: Recipe[] = [
     "inputs": [
       {
         "itemId": 230094,
-        "quantity": 300
+        "quantity": 600
       },
       {
         "itemId": 31113,
@@ -630,6 +630,168 @@ export const recipes: Recipe[] = [
     ],
     "output": {
       "itemId": 211151,
+      "quantity": 1
+    },
+    "goldCost": 0
+  },
+  {
+    "id": "sotet-dimenzio-ore-60291-240184-30",
+    "npc": "Sötét dimenzió őre",
+    "vendor": "Sötét dimenzió őre",
+    "vendorNpcVnum": 60291,
+    "label": "Sötét dimenzió őre • 240184",
+    "inputs": [
+      {
+        "itemId": 230096,
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "itemId": 240184,
+      "quantity": 2
+    },
+    "goldCost": 0
+  },
+  {
+    "id": "sotet-dimenzio-ore-60291-230032-31",
+    "npc": "Sötét dimenzió őre",
+    "vendor": "Sötét dimenzió őre",
+    "vendorNpcVnum": 60291,
+    "label": "Sötét dimenzió őre • 230032",
+    "inputs": [
+      {
+        "itemId": 230096,
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "itemId": 230032,
+      "quantity": 40
+    },
+    "goldCost": 0
+  },
+  {
+    "id": "sotet-dimenzio-ore-60291-230129-32",
+    "npc": "Sötét dimenzió őre",
+    "vendor": "Sötét dimenzió őre",
+    "vendorNpcVnum": 60291,
+    "label": "Sötét dimenzió őre • 230129",
+    "inputs": [
+      {
+        "itemId": 230096,
+        "quantity": 9
+      }
+    ],
+    "output": {
+      "itemId": 230129,
+      "quantity": 1
+    },
+    "goldCost": 0
+  },
+  {
+    "id": "sotet-dimenzio-ore-60291-240118-33",
+    "npc": "Sötét dimenzió őre",
+    "vendor": "Sötét dimenzió őre",
+    "vendorNpcVnum": 60291,
+    "label": "Sötét dimenzió őre • 240118",
+    "inputs": [
+      {
+        "itemId": 230096,
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "itemId": 240118,
+      "quantity": 3
+    },
+    "goldCost": 0
+  },
+  {
+    "id": "sotet-dimenzio-ore-60291-240016-34",
+    "npc": "Sötét dimenzió őre",
+    "vendor": "Sötét dimenzió őre",
+    "vendorNpcVnum": 60291,
+    "label": "Sötét dimenzió őre • 240016",
+    "inputs": [
+      {
+        "itemId": 230094,
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "itemId": 240016,
+      "quantity": 1
+    },
+    "goldCost": 0
+  },
+  {
+    "id": "sotet-dimenzio-ore-60291-30179-35",
+    "npc": "Sötét dimenzió őre",
+    "vendor": "Sötét dimenzió őre",
+    "vendorNpcVnum": 60291,
+    "label": "Sötét dimenzió őre • 30179",
+    "inputs": [
+      {
+        "itemId": 230094,
+        "quantity": 7
+      }
+    ],
+    "output": {
+      "itemId": 30179,
+      "quantity": 1
+    },
+    "goldCost": 0
+  },
+  {
+    "id": "sotet-dimenzio-ore-60291-30524-36",
+    "npc": "Sötét dimenzió őre",
+    "vendor": "Sötét dimenzió őre",
+    "vendorNpcVnum": 60291,
+    "label": "Sötét dimenzió őre • 30524",
+    "inputs": [
+      {
+        "itemId": 230094,
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "itemId": 30524,
+      "quantity": 1
+    },
+    "goldCost": 0
+  },
+  {
+    "id": "sotet-dimenzio-ore-60291-30525-37",
+    "npc": "Sötét dimenzió őre",
+    "vendor": "Sötét dimenzió őre",
+    "vendorNpcVnum": 60291,
+    "label": "Sötét dimenzió őre • 30525",
+    "inputs": [
+      {
+        "itemId": 230094,
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "itemId": 30525,
+      "quantity": 1
+    },
+    "goldCost": 0
+  },
+  {
+    "id": "sotet-dimenzio-ore-60291-230000-38",
+    "npc": "Sötét dimenzió őre",
+    "vendor": "Sötét dimenzió őre",
+    "vendorNpcVnum": 60291,
+    "label": "Sötét dimenzió őre • 230000",
+    "inputs": [
+      {
+        "itemId": 230094,
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "itemId": 230000,
       "quantity": 1
     },
     "goldCost": 0
