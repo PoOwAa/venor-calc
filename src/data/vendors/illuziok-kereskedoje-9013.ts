@@ -31,35 +31,17 @@ export const recipes: Recipe[] = [
     "inputs": [
       {
         "itemId": 30324,
-        "quantity": 4
+        "quantity": 6
       }
     ],
     "output": {
       "itemId": 240018,
       "quantity": 1
     },
-    "goldCost": 175000000
+    "goldCost": 350000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-240019-3",
-    "npc": "Illúziók kereskedője",
-    "vendor": "Illúziók kereskedője",
-    "vendorNpcVnum": 9013,
-    "label": "Illúziók kereskedője • 240019",
-    "inputs": [
-      {
-        "itemId": 30320,
-        "quantity": 3
-      }
-    ],
-    "output": {
-      "itemId": 240019,
-      "quantity": 1
-    },
-    "goldCost": 300000000
-  },
-  {
-    "id": "illuziok-kereskedoje-9013-240020-4",
+    "id": "illuziok-kereskedoje-9013-240020-3",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -77,7 +59,7 @@ export const recipes: Recipe[] = [
     "goldCost": 400000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-240021-5",
+    "id": "illuziok-kereskedoje-9013-240021-4",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -95,7 +77,7 @@ export const recipes: Recipe[] = [
     "goldCost": 400000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-240027-6",
+    "id": "illuziok-kereskedoje-9013-240027-5",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -113,7 +95,7 @@ export const recipes: Recipe[] = [
     "goldCost": 400000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-240022-7",
+    "id": "illuziok-kereskedoje-9013-240022-6",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -131,7 +113,7 @@ export const recipes: Recipe[] = [
     "goldCost": 400000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-240023-8",
+    "id": "illuziok-kereskedoje-9013-240023-7",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -149,7 +131,7 @@ export const recipes: Recipe[] = [
     "goldCost": 500000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-240028-9",
+    "id": "illuziok-kereskedoje-9013-240028-8",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -167,7 +149,7 @@ export const recipes: Recipe[] = [
     "goldCost": 500000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-240025-10",
+    "id": "illuziok-kereskedoje-9013-240025-9",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -185,7 +167,7 @@ export const recipes: Recipe[] = [
     "goldCost": 500000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-240024-11",
+    "id": "illuziok-kereskedoje-9013-240024-10",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -203,7 +185,7 @@ export const recipes: Recipe[] = [
     "goldCost": 1250000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-240125-12",
+    "id": "illuziok-kereskedoje-9013-240125-11",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -221,7 +203,7 @@ export const recipes: Recipe[] = [
     "goldCost": 300000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-240126-13",
+    "id": "illuziok-kereskedoje-9013-240126-12",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -239,7 +221,7 @@ export const recipes: Recipe[] = [
     "goldCost": 300000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-240127-14",
+    "id": "illuziok-kereskedoje-9013-240127-13",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -257,7 +239,7 @@ export const recipes: Recipe[] = [
     "goldCost": 300000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-240128-15",
+    "id": "illuziok-kereskedoje-9013-240128-14",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -275,7 +257,7 @@ export const recipes: Recipe[] = [
     "goldCost": 300000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-240132-16",
+    "id": "illuziok-kereskedoje-9013-240132-15",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -301,25 +283,33 @@ export const recipes: Recipe[] = [
     "goldCost": 5000000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-30320-17",
+    "id": "illuziok-kereskedoje-9013-240133-16",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
-    "label": "Illúziók kereskedője • 30320",
+    "label": "Illúziók kereskedője • 240133",
     "inputs": [
       {
-        "itemId": 30319,
-        "quantity": 2
+        "itemId": 240110,
+        "quantity": 3
+      },
+      {
+        "itemId": 30618,
+        "quantity": 5
+      },
+      {
+        "itemId": 30639,
+        "quantity": 10
       }
     ],
     "output": {
-      "itemId": 30320,
+      "itemId": 240133,
       "quantity": 1
     },
-    "goldCost": 10000000
+    "goldCost": 10000000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-30179-18",
+    "id": "illuziok-kereskedoje-9013-30179-17",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -337,7 +327,7 @@ export const recipes: Recipe[] = [
     "goldCost": 25000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-30179-19",
+    "id": "illuziok-kereskedoje-9013-30179-18",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -355,7 +345,7 @@ export const recipes: Recipe[] = [
     "goldCost": 20000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-71174-20",
+    "id": "illuziok-kereskedoje-9013-71174-19",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -373,7 +363,7 @@ export const recipes: Recipe[] = [
     "goldCost": 50000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-30613-21",
+    "id": "illuziok-kereskedoje-9013-30613-20",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -395,7 +385,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-70303-22",
+    "id": "illuziok-kereskedoje-9013-70303-21",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -417,7 +407,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-70303-23",
+    "id": "illuziok-kereskedoje-9013-70303-22",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -435,7 +425,7 @@ export const recipes: Recipe[] = [
     "goldCost": 150000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-240002-24",
+    "id": "illuziok-kereskedoje-9013-240002-23",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -461,15 +451,15 @@ export const recipes: Recipe[] = [
     "goldCost": 40000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-240002-25",
+    "id": "illuziok-kereskedoje-9013-240002-24",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
     "label": "Illúziók kereskedője • 240002",
     "inputs": [
       {
-        "itemId": 30320,
-        "quantity": 5
+        "itemId": 30324,
+        "quantity": 10
       },
       {
         "itemId": 30179,
@@ -483,7 +473,7 @@ export const recipes: Recipe[] = [
     "goldCost": 40000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-240142-26",
+    "id": "illuziok-kereskedoje-9013-240142-25",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -505,7 +495,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-71201-27",
+    "id": "illuziok-kereskedoje-9013-71201-26",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -527,7 +517,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-71201-28",
+    "id": "illuziok-kereskedoje-9013-71201-27",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -553,7 +543,7 @@ export const recipes: Recipe[] = [
     "goldCost": 200000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-56013-29",
+    "id": "illuziok-kereskedoje-9013-56013-28",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -579,7 +569,7 @@ export const recipes: Recipe[] = [
     "goldCost": 250000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-56013-30",
+    "id": "illuziok-kereskedoje-9013-56013-29",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -605,7 +595,7 @@ export const recipes: Recipe[] = [
     "goldCost": 500000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-31160-31",
+    "id": "illuziok-kereskedoje-9013-31160-30",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -631,7 +621,7 @@ export const recipes: Recipe[] = [
     "goldCost": 200000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-240004-32",
+    "id": "illuziok-kereskedoje-9013-240004-31",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -657,7 +647,7 @@ export const recipes: Recipe[] = [
     "goldCost": 200000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-31161-33",
+    "id": "illuziok-kereskedoje-9013-31161-32",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -683,7 +673,7 @@ export const recipes: Recipe[] = [
     "goldCost": 200000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-240109-34",
+    "id": "illuziok-kereskedoje-9013-240109-33",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -709,7 +699,7 @@ export const recipes: Recipe[] = [
     "goldCost": 1000000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-240184-35",
+    "id": "illuziok-kereskedoje-9013-240184-34",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -735,7 +725,7 @@ export const recipes: Recipe[] = [
     "goldCost": 5000000000
   },
   {
-    "id": "illuziok-kereskedoje-9013-230147-36",
+    "id": "illuziok-kereskedoje-9013-230147-35",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
     "vendorNpcVnum": 9013,
@@ -761,6 +751,32 @@ export const recipes: Recipe[] = [
     "goldCost": 5000000000
   },
   {
+    "id": "illuziok-kereskedoje-9013-240120-36",
+    "npc": "Illúziók kereskedője",
+    "vendor": "Illúziók kereskedője",
+    "vendorNpcVnum": 9013,
+    "label": "Illúziók kereskedője • 240120",
+    "inputs": [
+      {
+        "itemId": 240110,
+        "quantity": 1
+      },
+      {
+        "itemId": 31113,
+        "quantity": 1
+      },
+      {
+        "itemId": 230027,
+        "quantity": 100
+      }
+    ],
+    "output": {
+      "itemId": 240120,
+      "quantity": 1
+    },
+    "goldCost": 5000000000
+  },
+  {
     "id": "illuziok-kereskedoje-9013-240110-37",
     "npc": "Illúziók kereskedője",
     "vendor": "Illúziók kereskedője",
@@ -769,15 +785,15 @@ export const recipes: Recipe[] = [
     "inputs": [
       {
         "itemId": 230065,
-        "quantity": 100
+        "quantity": 50
       },
       {
         "itemId": 230004,
-        "quantity": 1
+        "quantity": 2
       },
       {
         "itemId": 230032,
-        "quantity": 1
+        "quantity": 6
       }
     ],
     "output": {

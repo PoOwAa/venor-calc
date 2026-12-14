@@ -215,7 +215,37 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "gerlinda-a-tortenesz-20084-230028-12",
+    "id": "gerlinda-a-tortenesz-20084-230161-12",
+    "npc": "Gerlinda, a történész",
+    "vendor": "Gerlinda, a történész",
+    "vendorNpcVnum": 20084,
+    "label": "Gerlinda, a történész • 230161",
+    "inputs": [
+      {
+        "itemId": 230028,
+        "quantity": 100
+      },
+      {
+        "itemId": 39023,
+        "quantity": 100
+      },
+      {
+        "itemId": 72347,
+        "quantity": 100
+      },
+      {
+        "itemId": 30639,
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "itemId": 230161,
+      "quantity": 1
+    },
+    "goldCost": 0
+  },
+  {
+    "id": "gerlinda-a-tortenesz-20084-230028-13",
     "npc": "Gerlinda, a történész",
     "vendor": "Gerlinda, a történész",
     "vendorNpcVnum": 20084,
@@ -233,7 +263,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "gerlinda-a-tortenesz-20084-230028-13",
+    "id": "gerlinda-a-tortenesz-20084-230028-14",
     "npc": "Gerlinda, a történész",
     "vendor": "Gerlinda, a történész",
     "vendorNpcVnum": 20084,
@@ -251,7 +281,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "gerlinda-a-tortenesz-20084-230028-14",
+    "id": "gerlinda-a-tortenesz-20084-230028-15",
     "npc": "Gerlinda, a történész",
     "vendor": "Gerlinda, a történész",
     "vendorNpcVnum": 20084,
@@ -269,7 +299,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "gerlinda-a-tortenesz-20084-230028-15",
+    "id": "gerlinda-a-tortenesz-20084-230028-16",
     "npc": "Gerlinda, a történész",
     "vendor": "Gerlinda, a történész",
     "vendorNpcVnum": 20084,
@@ -287,7 +317,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "gerlinda-a-tortenesz-20084-230028-16",
+    "id": "gerlinda-a-tortenesz-20084-230028-17",
     "npc": "Gerlinda, a történész",
     "vendor": "Gerlinda, a történész",
     "vendorNpcVnum": 20084,
@@ -305,7 +335,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "gerlinda-a-tortenesz-20084-230028-17",
+    "id": "gerlinda-a-tortenesz-20084-230028-18",
     "npc": "Gerlinda, a történész",
     "vendor": "Gerlinda, a történész",
     "vendorNpcVnum": 20084,
@@ -323,7 +353,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "gerlinda-a-tortenesz-20084-230028-18",
+    "id": "gerlinda-a-tortenesz-20084-230028-19",
     "npc": "Gerlinda, a történész",
     "vendor": "Gerlinda, a történész",
     "vendorNpcVnum": 20084,
@@ -341,7 +371,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "gerlinda-a-tortenesz-20084-230028-19",
+    "id": "gerlinda-a-tortenesz-20084-230028-20",
     "npc": "Gerlinda, a történész",
     "vendor": "Gerlinda, a történész",
     "vendorNpcVnum": 20084,
@@ -359,7 +389,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "gerlinda-a-tortenesz-20084-230028-20",
+    "id": "gerlinda-a-tortenesz-20084-230028-21",
     "npc": "Gerlinda, a történész",
     "vendor": "Gerlinda, a történész",
     "vendorNpcVnum": 20084,
@@ -377,7 +407,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "gerlinda-a-tortenesz-20084-230028-21",
+    "id": "gerlinda-a-tortenesz-20084-230028-22",
     "npc": "Gerlinda, a történész",
     "vendor": "Gerlinda, a történész",
     "vendorNpcVnum": 20084,
@@ -395,7 +425,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "gerlinda-a-tortenesz-20084-230028-22",
+    "id": "gerlinda-a-tortenesz-20084-230028-23",
     "npc": "Gerlinda, a történész",
     "vendor": "Gerlinda, a történész",
     "vendorNpcVnum": 20084,
@@ -413,7 +443,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "gerlinda-a-tortenesz-20084-210186-23",
+    "id": "gerlinda-a-tortenesz-20084-210186-24",
     "npc": "Gerlinda, a történész",
     "vendor": "Gerlinda, a történész",
     "vendorNpcVnum": 20084,
@@ -439,7 +469,7 @@ export const recipes: Recipe[] = [
     "goldCost": 500000000
   },
   {
-    "id": "gerlinda-a-tortenesz-20084-210187-24",
+    "id": "gerlinda-a-tortenesz-20084-210187-25",
     "npc": "Gerlinda, a történész",
     "vendor": "Gerlinda, a történész",
     "vendorNpcVnum": 20084,
@@ -465,7 +495,7 @@ export const recipes: Recipe[] = [
     "goldCost": 500000000
   },
   {
-    "id": "gerlinda-a-tortenesz-20084-39023-25",
+    "id": "gerlinda-a-tortenesz-20084-39023-26",
     "npc": "Gerlinda, a történész",
     "vendor": "Gerlinda, a történész",
     "vendorNpcVnum": 20084,
@@ -483,7 +513,7 @@ export const recipes: Recipe[] = [
     "goldCost": 50000000
   },
   {
-    "id": "gerlinda-a-tortenesz-20084-72347-26",
+    "id": "gerlinda-a-tortenesz-20084-72347-27",
     "npc": "Gerlinda, a történész",
     "vendor": "Gerlinda, a történész",
     "vendorNpcVnum": 20084,

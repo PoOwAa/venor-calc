@@ -279,50 +279,6 @@ export const recipes: Recipe[] = [
     "goldCost": 500000000
   },
   {
-    "id": "alkimista-20001-240104-16",
-    "npc": "Alkimista",
-    "vendor": "Alkimista",
-    "vendorNpcVnum": 20001,
-    "label": "Alkimista • 240104",
-    "inputs": [
-      {
-        "itemId": 240103,
-        "quantity": 5
-      },
-      {
-        "itemId": 230082,
-        "quantity": 2
-      },
-      {
-        "itemId": 230069,
-        "quantity": 2
-      }
-    ],
-    "output": {
-      "itemId": 240104,
-      "quantity": 1
-    },
-    "goldCost": 500000000
-  },
-  {
-    "id": "alkimista-20001-240105-17",
-    "npc": "Alkimista",
-    "vendor": "Alkimista",
-    "vendorNpcVnum": 20001,
-    "label": "Alkimista • 240105",
-    "inputs": [
-      {
-        "itemId": 240104,
-        "quantity": 5
-      }
-    ],
-    "output": {
-      "itemId": 240105,
-      "quantity": 1
-    },
-    "goldCost": 500000000
-  },
-  {
     "id": "alkimista-20001-100700-18",
     "npc": "Alkimista",
     "vendor": "Alkimista",

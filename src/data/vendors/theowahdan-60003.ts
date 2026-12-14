@@ -591,5 +591,35 @@ export const recipes: Recipe[] = [
       "quantity": 1
     },
     "goldCost": 500000000
+  },
+  {
+    "id": "theowahdan-60003-210122-27",
+    "npc": "Theowahdan",
+    "vendor": "Theowahdan",
+    "vendorNpcVnum": 60003,
+    "label": "Theowahdan • 210122",
+    "inputs": [
+      {
+        "itemId": 210081,
+        "quantity": 2
+      },
+      {
+        "itemId": 230159,
+        "quantity": 500
+      },
+      {
+        "itemId": 230160,
+        "quantity": 50
+      },
+      {
+        "itemId": 31113,
+        "quantity": 100
+      }
+    ],
+    "output": {
+      "itemId": 210122,
+      "quantity": 1
+    },
+    "goldCost": 500000000
   }
 ];

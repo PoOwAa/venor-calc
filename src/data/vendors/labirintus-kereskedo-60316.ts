@@ -603,7 +603,33 @@ export const recipes: Recipe[] = [
     "goldCost": 20000000000
   },
   {
-    "id": "labirintus-kereskedo-60316-230144-24",
+    "id": "labirintus-kereskedo-60316-230069-24",
+    "npc": "Labirintus kereskedő",
+    "vendor": "Labirintus kereskedő",
+    "vendorNpcVnum": 60316,
+    "label": "Labirintus kereskedő • 230069",
+    "inputs": [
+      {
+        "itemId": 230070,
+        "quantity": 200
+      },
+      {
+        "itemId": 31113,
+        "quantity": 5
+      },
+      {
+        "itemId": 230071,
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "itemId": 230069,
+      "quantity": 1
+    },
+    "goldCost": 30000000000
+  },
+  {
+    "id": "labirintus-kereskedo-60316-230144-25",
     "npc": "Labirintus kereskedő",
     "vendor": "Labirintus kereskedő",
     "vendorNpcVnum": 60316,
@@ -625,7 +651,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "labirintus-kereskedo-60316-230144-25",
+    "id": "labirintus-kereskedo-60316-230144-26",
     "npc": "Labirintus kereskedő",
     "vendor": "Labirintus kereskedő",
     "vendorNpcVnum": 60316,
@@ -647,7 +673,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "labirintus-kereskedo-60316-230144-26",
+    "id": "labirintus-kereskedo-60316-230144-27",
     "npc": "Labirintus kereskedő",
     "vendor": "Labirintus kereskedő",
     "vendorNpcVnum": 60316,
@@ -669,7 +695,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "labirintus-kereskedo-60316-230144-27",
+    "id": "labirintus-kereskedo-60316-230144-28",
     "npc": "Labirintus kereskedő",
     "vendor": "Labirintus kereskedő",
     "vendorNpcVnum": 60316,
@@ -691,7 +717,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "labirintus-kereskedo-60316-230144-28",
+    "id": "labirintus-kereskedo-60316-230144-29",
     "npc": "Labirintus kereskedő",
     "vendor": "Labirintus kereskedő",
     "vendorNpcVnum": 60316,
@@ -713,7 +739,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "labirintus-kereskedo-60316-230144-29",
+    "id": "labirintus-kereskedo-60316-230144-30",
     "npc": "Labirintus kereskedő",
     "vendor": "Labirintus kereskedő",
     "vendorNpcVnum": 60316,

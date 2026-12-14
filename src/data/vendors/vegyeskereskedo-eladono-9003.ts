@@ -612,7 +612,33 @@ export const recipes: Recipe[] = [
     "goldCost": 500000000
   },
   {
-    "id": "vegyeskereskedo-eladono-9003-210121-34",
+    "id": "vegyeskereskedo-eladono-9003-240202-34",
+    "npc": "Vegyeskereskedő Eladónő",
+    "vendor": "Vegyeskereskedő Eladónő",
+    "vendorNpcVnum": 9003,
+    "label": "Vegyeskereskedő Eladónő • 240202",
+    "inputs": [
+      {
+        "itemId": 240170,
+        "quantity": 2
+      },
+      {
+        "itemId": 230032,
+        "quantity": 2
+      },
+      {
+        "itemId": 230065,
+        "quantity": 50
+      }
+    ],
+    "output": {
+      "itemId": 240202,
+      "quantity": 1
+    },
+    "goldCost": 1000000000
+  },
+  {
+    "id": "vegyeskereskedo-eladono-9003-210121-35",
     "npc": "Vegyeskereskedő Eladónő",
     "vendor": "Vegyeskereskedő Eladónő",
     "vendorNpcVnum": 9003,
@@ -634,7 +660,7 @@ export const recipes: Recipe[] = [
     "goldCost": 200000000000
   },
   {
-    "id": "vegyeskereskedo-eladono-9003-30255-35",
+    "id": "vegyeskereskedo-eladono-9003-30255-36",
     "npc": "Vegyeskereskedő Eladónő",
     "vendor": "Vegyeskereskedő Eladónő",
     "vendorNpcVnum": 9003,
@@ -650,5 +676,23 @@ export const recipes: Recipe[] = [
       "quantity": 1
     },
     "goldCost": 2000000000
+  },
+  {
+    "id": "vegyeskereskedo-eladono-9003-240196-37",
+    "npc": "Vegyeskereskedő Eladónő",
+    "vendor": "Vegyeskereskedő Eladónő",
+    "vendorNpcVnum": 9003,
+    "label": "Vegyeskereskedő Eladónő • 240196",
+    "inputs": [
+      {
+        "itemId": 230162,
+        "quantity": 50
+      }
+    ],
+    "output": {
+      "itemId": 240196,
+      "quantity": 1
+    },
+    "goldCost": 200000000
   }
 ];

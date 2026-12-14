@@ -1018,5 +1018,23 @@ export const recipes: Recipe[] = [
       "quantity": 1
     },
     "goldCost": 500000000
+  },
+  {
+    "id": "haborus-mester-20383-211104-44",
+    "npc": "Háborús Mester",
+    "vendor": "Háborús Mester",
+    "vendorNpcVnum": 20383,
+    "label": "Háborús Mester • 211104",
+    "inputs": [
+      {
+        "itemId": 39075,
+        "quantity": 3000
+      }
+    ],
+    "output": {
+      "itemId": 211104,
+      "quantity": 1
+    },
+    "goldCost": 500000000
   }
 ];

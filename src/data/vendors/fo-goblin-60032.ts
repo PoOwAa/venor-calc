@@ -184,25 +184,7 @@ export const recipes: Recipe[] = [
     "goldCost": 10000000
   },
   {
-    "id": "fo-goblin-60032-30319-11",
-    "npc": "Fő Goblin",
-    "vendor": "Fő Goblin",
-    "vendorNpcVnum": 60032,
-    "label": "Fő Goblin • 30319",
-    "inputs": [
-      {
-        "itemId": 230034,
-        "quantity": 2
-      }
-    ],
-    "output": {
-      "itemId": 30319,
-      "quantity": 1
-    },
-    "goldCost": 10000000
-  },
-  {
-    "id": "fo-goblin-60032-30179-12",
+    "id": "fo-goblin-60032-30179-11",
     "npc": "Fő Goblin",
     "vendor": "Fő Goblin",
     "vendorNpcVnum": 60032,
@@ -220,7 +202,7 @@ export const recipes: Recipe[] = [
     "goldCost": 20000000
   },
   {
-    "id": "fo-goblin-60032-71174-13",
+    "id": "fo-goblin-60032-71174-12",
     "npc": "Fő Goblin",
     "vendor": "Fő Goblin",
     "vendorNpcVnum": 60032,
@@ -238,7 +220,7 @@ export const recipes: Recipe[] = [
     "goldCost": 50000000
   },
   {
-    "id": "fo-goblin-60032-30613-14",
+    "id": "fo-goblin-60032-30613-13",
     "npc": "Fő Goblin",
     "vendor": "Fő Goblin",
     "vendorNpcVnum": 60032,
@@ -256,7 +238,7 @@ export const recipes: Recipe[] = [
     "goldCost": 50000000
   },
   {
-    "id": "fo-goblin-60032-70303-15",
+    "id": "fo-goblin-60032-70303-14",
     "npc": "Fő Goblin",
     "vendor": "Fő Goblin",
     "vendorNpcVnum": 60032,
@@ -274,7 +256,7 @@ export const recipes: Recipe[] = [
     "goldCost": 150000000
   },
   {
-    "id": "fo-goblin-60032-240002-16",
+    "id": "fo-goblin-60032-240002-15",
     "npc": "Fő Goblin",
     "vendor": "Fő Goblin",
     "vendorNpcVnum": 60032,
@@ -292,7 +274,7 @@ export const recipes: Recipe[] = [
     "goldCost": 25000000
   },
   {
-    "id": "fo-goblin-60032-71201-17",
+    "id": "fo-goblin-60032-71201-16",
     "npc": "Fő Goblin",
     "vendor": "Fő Goblin",
     "vendorNpcVnum": 60032,
@@ -310,7 +292,7 @@ export const recipes: Recipe[] = [
     "goldCost": 150000000
   },
   {
-    "id": "fo-goblin-60032-56013-18",
+    "id": "fo-goblin-60032-56013-17",
     "npc": "Fő Goblin",
     "vendor": "Fő Goblin",
     "vendorNpcVnum": 60032,
@@ -328,7 +310,7 @@ export const recipes: Recipe[] = [
     "goldCost": 50000000
   },
   {
-    "id": "fo-goblin-60032-240181-19",
+    "id": "fo-goblin-60032-240181-18",
     "npc": "Fő Goblin",
     "vendor": "Fő Goblin",
     "vendorNpcVnum": 60032,

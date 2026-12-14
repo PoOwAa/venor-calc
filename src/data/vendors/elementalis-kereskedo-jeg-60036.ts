@@ -1353,12 +1353,12 @@ export const recipes: Recipe[] = [
     "inputs": [
       {
         "itemId": 230048,
-        "quantity": 2
+        "quantity": 1
       }
     ],
     "output": {
       "itemId": 30524,
-      "quantity": 1
+      "quantity": 2
     },
     "goldCost": 0
   },
@@ -1371,12 +1371,12 @@ export const recipes: Recipe[] = [
     "inputs": [
       {
         "itemId": 230048,
-        "quantity": 2
+        "quantity": 1
       }
     ],
     "output": {
       "itemId": 30525,
-      "quantity": 1
+      "quantity": 2
     },
     "goldCost": 0
   },
@@ -1389,12 +1389,61 @@ export const recipes: Recipe[] = [
     "inputs": [
       {
         "itemId": 230048,
-        "quantity": 2
+        "quantity": 1
       }
     ],
     "output": {
       "itemId": 230000,
-      "quantity": 1
+      "quantity": 2
+    },
+    "goldCost": 0
+  },
+  {
+    "id": "elementalis-kereskedo-jeg-60036-30324-74",
+    "npc": "Elementális kereskedő (Jég)",
+    "vendor": "Elementális kereskedő (Jég)",
+    "vendorNpcVnum": 60036,
+    "label": "Elementális kereskedő (Jég) • 30324",
+    "inputs": [
+      {
+        "itemId": 30319,
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "itemId": 30324,
+      "quantity": 2
+    },
+    "goldCost": 0
+  },
+  {
+    "id": "elementalis-kereskedo-jeg-60036-30324-75",
+    "npc": "Elementális kereskedő (Jég)",
+    "vendor": "Elementális kereskedő (Jég)",
+    "vendorNpcVnum": 60036,
+    "label": "Elementális kereskedő (Jég) • 30324",
+    "inputs": [
+      {
+        "itemId": 30320,
+        "quantity": 1
+      }
+    ],
+    "output": {
+      "itemId": 30324,
+      "quantity": 5
+    },
+    "goldCost": 0
+  },
+  {
+    "id": "elementalis-kereskedo-jeg-60036-240018-76",
+    "npc": "Elementális kereskedő (Jég)",
+    "vendor": "Elementális kereskedő (Jég)",
+    "vendorNpcVnum": 60036,
+    "label": "Elementális kereskedő (Jég) • 240018",
+    "inputs": [],
+    "output": {
+      "itemId": 240018,
+      "quantity": 2
     },
     "goldCost": 0
   }

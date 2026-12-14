@@ -149,7 +149,43 @@ export const recipes: Recipe[] = [
     "goldCost": 1000000000
   },
   {
-    "id": "kovacs-20016-230003-9",
+    "id": "kovacs-20016-250048-9",
+    "npc": "Kovács",
+    "vendor": "Kovács",
+    "vendorNpcVnum": 20016,
+    "label": "Kovács • 250048",
+    "inputs": [
+      {
+        "itemId": 250010,
+        "quantity": 3
+      }
+    ],
+    "output": {
+      "itemId": 250048,
+      "quantity": 1
+    },
+    "goldCost": 1000000000
+  },
+  {
+    "id": "kovacs-20016-250049-10",
+    "npc": "Kovács",
+    "vendor": "Kovács",
+    "vendorNpcVnum": 20016,
+    "label": "Kovács • 250049",
+    "inputs": [
+      {
+        "itemId": 250029,
+        "quantity": 3
+      }
+    ],
+    "output": {
+      "itemId": 250049,
+      "quantity": 1
+    },
+    "goldCost": 5000000000
+  },
+  {
+    "id": "kovacs-20016-230003-11",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -167,7 +203,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "kovacs-20016-230004-10",
+    "id": "kovacs-20016-230004-12",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -185,7 +221,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "kovacs-20016-31113-11",
+    "id": "kovacs-20016-31113-13",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -211,7 +247,7 @@ export const recipes: Recipe[] = [
     "goldCost": 1500000000
   },
   {
-    "id": "kovacs-20016-230032-12",
+    "id": "kovacs-20016-230032-14",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -237,7 +273,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "kovacs-20016-230032-13",
+    "id": "kovacs-20016-230032-15",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -255,7 +291,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "kovacs-20016-230017-14",
+    "id": "kovacs-20016-230017-16",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -263,11 +299,11 @@ export const recipes: Recipe[] = [
     "inputs": [
       {
         "itemId": 230015,
-        "quantity": 25
+        "quantity": 75
       },
       {
         "itemId": 230010,
-        "quantity": 20
+        "quantity": 30
       }
     ],
     "output": {
@@ -277,7 +313,7 @@ export const recipes: Recipe[] = [
     "goldCost": 200000000
   },
   {
-    "id": "kovacs-20016-230018-15",
+    "id": "kovacs-20016-230018-17",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -285,11 +321,11 @@ export const recipes: Recipe[] = [
     "inputs": [
       {
         "itemId": 30608,
-        "quantity": 25
+        "quantity": 75
       },
       {
         "itemId": 230010,
-        "quantity": 20
+        "quantity": 30
       }
     ],
     "output": {
@@ -299,7 +335,7 @@ export const recipes: Recipe[] = [
     "goldCost": 200000000
   },
   {
-    "id": "kovacs-20016-230019-16",
+    "id": "kovacs-20016-230019-18",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -307,11 +343,11 @@ export const recipes: Recipe[] = [
     "inputs": [
       {
         "itemId": 230006,
-        "quantity": 25
+        "quantity": 75
       },
       {
         "itemId": 230010,
-        "quantity": 20
+        "quantity": 30
       }
     ],
     "output": {
@@ -321,7 +357,7 @@ export const recipes: Recipe[] = [
     "goldCost": 200000000
   },
   {
-    "id": "kovacs-20016-30639-17",
+    "id": "kovacs-20016-30639-19",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -339,7 +375,7 @@ export const recipes: Recipe[] = [
     "goldCost": 5000000
   },
   {
-    "id": "kovacs-20016-30639-18",
+    "id": "kovacs-20016-30639-20",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -357,7 +393,7 @@ export const recipes: Recipe[] = [
     "goldCost": 5000000
   },
   {
-    "id": "kovacs-20016-30639-19",
+    "id": "kovacs-20016-30639-21",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -375,7 +411,7 @@ export const recipes: Recipe[] = [
     "goldCost": 5000000
   },
   {
-    "id": "kovacs-20016-30620-20",
+    "id": "kovacs-20016-30620-22",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -393,7 +429,7 @@ export const recipes: Recipe[] = [
     "goldCost": 5000000
   },
   {
-    "id": "kovacs-20016-30621-21",
+    "id": "kovacs-20016-30621-23",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -411,7 +447,7 @@ export const recipes: Recipe[] = [
     "goldCost": 5000000
   },
   {
-    "id": "kovacs-20016-30193-22",
+    "id": "kovacs-20016-30193-24",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -429,7 +465,7 @@ export const recipes: Recipe[] = [
     "goldCost": 5000000
   },
   {
-    "id": "kovacs-20016-250007-23",
+    "id": "kovacs-20016-250007-25",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -451,7 +487,7 @@ export const recipes: Recipe[] = [
     "goldCost": 500000000
   },
   {
-    "id": "kovacs-20016-250007-24",
+    "id": "kovacs-20016-250007-26",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -473,7 +509,7 @@ export const recipes: Recipe[] = [
     "goldCost": 500000000
   },
   {
-    "id": "kovacs-20016-250006-25",
+    "id": "kovacs-20016-250006-27",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -495,7 +531,7 @@ export const recipes: Recipe[] = [
     "goldCost": 50000000
   },
   {
-    "id": "kovacs-20016-250006-26",
+    "id": "kovacs-20016-250006-28",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -517,7 +553,7 @@ export const recipes: Recipe[] = [
     "goldCost": 50000000
   },
   {
-    "id": "kovacs-20016-230040-27",
+    "id": "kovacs-20016-230040-29",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -547,7 +583,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "kovacs-20016-230040-28",
+    "id": "kovacs-20016-230040-30",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -577,7 +613,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "kovacs-20016-71052-29",
+    "id": "kovacs-20016-71052-31",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -603,7 +639,7 @@ export const recipes: Recipe[] = [
     "goldCost": 200000000
   },
   {
-    "id": "kovacs-20016-71052-30",
+    "id": "kovacs-20016-71052-32",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -629,7 +665,7 @@ export const recipes: Recipe[] = [
     "goldCost": 200000000
   },
   {
-    "id": "kovacs-20016-71051-31",
+    "id": "kovacs-20016-71051-33",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -651,7 +687,7 @@ export const recipes: Recipe[] = [
     "goldCost": 750000000
   },
   {
-    "id": "kovacs-20016-71051-32",
+    "id": "kovacs-20016-71051-34",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -677,7 +713,7 @@ export const recipes: Recipe[] = [
     "goldCost": 750000000
   },
   {
-    "id": "kovacs-20016-250015-33",
+    "id": "kovacs-20016-250015-35",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -695,7 +731,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "kovacs-20016-250000-34",
+    "id": "kovacs-20016-250000-36",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -717,7 +753,7 @@ export const recipes: Recipe[] = [
     "goldCost": 500000000
   },
   {
-    "id": "kovacs-20016-250001-35",
+    "id": "kovacs-20016-250001-37",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -739,7 +775,7 @@ export const recipes: Recipe[] = [
     "goldCost": 250000000
   },
   {
-    "id": "kovacs-20016-184016-36",
+    "id": "kovacs-20016-184016-38",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -757,7 +793,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "kovacs-20016-184017-37",
+    "id": "kovacs-20016-184017-39",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -775,7 +811,7 @@ export const recipes: Recipe[] = [
     "goldCost": 500000000
   },
   {
-    "id": "kovacs-20016-31128-38",
+    "id": "kovacs-20016-31128-40",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -793,7 +829,7 @@ export const recipes: Recipe[] = [
     "goldCost": 250000000
   },
   {
-    "id": "kovacs-20016-31129-39",
+    "id": "kovacs-20016-31129-41",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -811,7 +847,7 @@ export const recipes: Recipe[] = [
     "goldCost": 250000000
   },
   {
-    "id": "kovacs-20016-230005-40",
+    "id": "kovacs-20016-230005-42",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -829,7 +865,7 @@ export const recipes: Recipe[] = [
     "goldCost": 250000000
   },
   {
-    "id": "kovacs-20016-30603-41",
+    "id": "kovacs-20016-30603-43",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -847,7 +883,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "kovacs-20016-30602-42",
+    "id": "kovacs-20016-30602-44",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -865,7 +901,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "kovacs-20016-30616-43",
+    "id": "kovacs-20016-30616-45",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -887,7 +923,7 @@ export const recipes: Recipe[] = [
     "goldCost": 200000000
   },
   {
-    "id": "kovacs-20016-30617-44",
+    "id": "kovacs-20016-30617-46",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -909,7 +945,7 @@ export const recipes: Recipe[] = [
     "goldCost": 200000000
   },
   {
-    "id": "kovacs-20016-250023-45",
+    "id": "kovacs-20016-250023-47",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -931,7 +967,7 @@ export const recipes: Recipe[] = [
     "goldCost": 200000000
   },
   {
-    "id": "kovacs-20016-250024-46",
+    "id": "kovacs-20016-250024-48",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -953,7 +989,7 @@ export const recipes: Recipe[] = [
     "goldCost": 200000000
   },
   {
-    "id": "kovacs-20016-250025-47",
+    "id": "kovacs-20016-250025-49",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -975,7 +1011,7 @@ export const recipes: Recipe[] = [
     "goldCost": 200000000
   },
   {
-    "id": "kovacs-20016-250026-48",
+    "id": "kovacs-20016-250026-50",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -997,7 +1033,7 @@ export const recipes: Recipe[] = [
     "goldCost": 200000000
   },
   {
-    "id": "kovacs-20016-250027-49",
+    "id": "kovacs-20016-250027-51",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -1019,7 +1055,7 @@ export const recipes: Recipe[] = [
     "goldCost": 200000000
   },
   {
-    "id": "kovacs-20016-250028-50",
+    "id": "kovacs-20016-250028-52",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -1041,7 +1077,7 @@ export const recipes: Recipe[] = [
     "goldCost": 200000000
   },
   {
-    "id": "kovacs-20016-200320-51",
+    "id": "kovacs-20016-200320-53",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -1059,7 +1095,7 @@ export const recipes: Recipe[] = [
     "goldCost": 20000000000
   },
   {
-    "id": "kovacs-20016-240036-52",
+    "id": "kovacs-20016-240036-54",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -1085,7 +1121,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "kovacs-20016-230130-53",
+    "id": "kovacs-20016-230130-55",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -1103,7 +1139,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "kovacs-20016-230130-54",
+    "id": "kovacs-20016-230130-56",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -1121,7 +1157,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "kovacs-20016-230130-55",
+    "id": "kovacs-20016-230130-57",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -1139,7 +1175,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "kovacs-20016-30600-56",
+    "id": "kovacs-20016-30600-58",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -1157,7 +1193,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "kovacs-20016-30601-57",
+    "id": "kovacs-20016-30601-59",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -1175,7 +1211,7 @@ export const recipes: Recipe[] = [
     "goldCost": 100000000
   },
   {
-    "id": "kovacs-20016-18080-58",
+    "id": "kovacs-20016-18080-60",
     "npc": "Kovács",
     "vendor": "Kovács",
     "vendorNpcVnum": 20016,
@@ -1195,5 +1231,139 @@ export const recipes: Recipe[] = [
       "quantity": 1
     },
     "goldCost": 2500000000
+  },
+  {
+    "id": "kovacs-20016-280000-61",
+    "npc": "Kovács",
+    "vendor": "Kovács",
+    "vendorNpcVnum": 20016,
+    "label": "Kovács • 280000",
+    "inputs": [
+      {
+        "itemId": 230079,
+        "quantity": 100
+      },
+      {
+        "itemId": 30616,
+        "quantity": 5
+      },
+      {
+        "itemId": 30617,
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "itemId": 280000,
+      "quantity": 1
+    },
+    "goldCost": 1000000000
+  },
+  {
+    "id": "kovacs-20016-281000-62",
+    "npc": "Kovács",
+    "vendor": "Kovács",
+    "vendorNpcVnum": 20016,
+    "label": "Kovács • 281000",
+    "inputs": [
+      {
+        "itemId": 230059,
+        "quantity": 50
+      },
+      {
+        "itemId": 101003,
+        "quantity": 20
+      },
+      {
+        "itemId": 230032,
+        "quantity": 20
+      }
+    ],
+    "output": {
+      "itemId": 281000,
+      "quantity": 1
+    },
+    "goldCost": 5000000000
+  },
+  {
+    "id": "kovacs-20016-282000-63",
+    "npc": "Kovács",
+    "vendor": "Kovács",
+    "vendorNpcVnum": 20016,
+    "label": "Kovács • 282000",
+    "inputs": [
+      {
+        "itemId": 230081,
+        "quantity": 2000
+      },
+      {
+        "itemId": 31113,
+        "quantity": 10
+      },
+      {
+        "itemId": 30639,
+        "quantity": 100
+      }
+    ],
+    "output": {
+      "itemId": 282000,
+      "quantity": 1
+    },
+    "goldCost": 20000000000
+  },
+  {
+    "id": "kovacs-20016-285000-64",
+    "npc": "Kovács",
+    "vendor": "Kovács",
+    "vendorNpcVnum": 20016,
+    "label": "Kovács • 285000",
+    "inputs": [
+      {
+        "itemId": 230160,
+        "quantity": 10
+      },
+      {
+        "itemId": 31113,
+        "quantity": 20
+      },
+      {
+        "itemId": 230082,
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "itemId": 285000,
+      "quantity": 1
+    },
+    "goldCost": 20000000000
+  },
+  {
+    "id": "kovacs-20016-283000-65",
+    "npc": "Kovács",
+    "vendor": "Kovács",
+    "vendorNpcVnum": 20016,
+    "label": "Kovács • 283000",
+    "inputs": [
+      {
+        "itemId": 230160,
+        "quantity": 100
+      },
+      {
+        "itemId": 230070,
+        "quantity": 500
+      },
+      {
+        "itemId": 230082,
+        "quantity": 5
+      },
+      {
+        "itemId": 230159,
+        "quantity": 200
+      }
+    ],
+    "output": {
+      "itemId": 283000,
+      "quantity": 1
+    },
+    "goldCost": 200000000000
   }
 ];

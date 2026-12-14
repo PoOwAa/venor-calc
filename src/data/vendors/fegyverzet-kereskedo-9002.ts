@@ -57,7 +57,79 @@ export const recipes: Recipe[] = [
     "goldCost": 1000000
   },
   {
-    "id": "fegyverzet-kereskedo-9002-14009-5",
+    "id": "fegyverzet-kereskedo-9002-11494-5",
+    "npc": "Fegyverzet-kereskedő",
+    "vendor": "Fegyverzet-kereskedő",
+    "vendorNpcVnum": 9002,
+    "label": "Fegyverzet-kereskedő • 11494",
+    "inputs": [
+      {
+        "itemId": 230103,
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "itemId": 11494,
+      "quantity": 1
+    },
+    "goldCost": 0
+  },
+  {
+    "id": "fegyverzet-kereskedo-9002-11294-6",
+    "npc": "Fegyverzet-kereskedő",
+    "vendor": "Fegyverzet-kereskedő",
+    "vendorNpcVnum": 9002,
+    "label": "Fegyverzet-kereskedő • 11294",
+    "inputs": [
+      {
+        "itemId": 230103,
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "itemId": 11294,
+      "quantity": 1
+    },
+    "goldCost": 0
+  },
+  {
+    "id": "fegyverzet-kereskedo-9002-11894-7",
+    "npc": "Fegyverzet-kereskedő",
+    "vendor": "Fegyverzet-kereskedő",
+    "vendorNpcVnum": 9002,
+    "label": "Fegyverzet-kereskedő • 11894",
+    "inputs": [
+      {
+        "itemId": 230103,
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "itemId": 11894,
+      "quantity": 1
+    },
+    "goldCost": 0
+  },
+  {
+    "id": "fegyverzet-kereskedo-9002-11694-8",
+    "npc": "Fegyverzet-kereskedő",
+    "vendor": "Fegyverzet-kereskedő",
+    "vendorNpcVnum": 9002,
+    "label": "Fegyverzet-kereskedő • 11694",
+    "inputs": [
+      {
+        "itemId": 230103,
+        "quantity": 5
+      }
+    ],
+    "output": {
+      "itemId": 11694,
+      "quantity": 1
+    },
+    "goldCost": 0
+  },
+  {
+    "id": "fegyverzet-kereskedo-9002-14009-9",
     "npc": "Fegyverzet-kereskedő",
     "vendor": "Fegyverzet-kereskedő",
     "vendorNpcVnum": 9002,
@@ -70,7 +142,7 @@ export const recipes: Recipe[] = [
     "goldCost": 1000000
   },
   {
-    "id": "fegyverzet-kereskedo-9002-17009-6",
+    "id": "fegyverzet-kereskedo-9002-17009-10",
     "npc": "Fegyverzet-kereskedő",
     "vendor": "Fegyverzet-kereskedő",
     "vendorNpcVnum": 9002,
@@ -83,7 +155,7 @@ export const recipes: Recipe[] = [
     "goldCost": 1000000
   },
   {
-    "id": "fegyverzet-kereskedo-9002-15009-7",
+    "id": "fegyverzet-kereskedo-9002-15009-11",
     "npc": "Fegyverzet-kereskedő",
     "vendor": "Fegyverzet-kereskedő",
     "vendorNpcVnum": 9002,
@@ -96,7 +168,7 @@ export const recipes: Recipe[] = [
     "goldCost": 1000000
   },
   {
-    "id": "fegyverzet-kereskedo-9002-13009-8",
+    "id": "fegyverzet-kereskedo-9002-13009-12",
     "npc": "Fegyverzet-kereskedő",
     "vendor": "Fegyverzet-kereskedő",
     "vendorNpcVnum": 9002,
@@ -109,7 +181,7 @@ export const recipes: Recipe[] = [
     "goldCost": 1000000
   },
   {
-    "id": "fegyverzet-kereskedo-9002-12349-9",
+    "id": "fegyverzet-kereskedo-9002-12349-13",
     "npc": "Fegyverzet-kereskedő",
     "vendor": "Fegyverzet-kereskedő",
     "vendorNpcVnum": 9002,
@@ -122,7 +194,7 @@ export const recipes: Recipe[] = [
     "goldCost": 1000000
   },
   {
-    "id": "fegyverzet-kereskedo-9002-12489-10",
+    "id": "fegyverzet-kereskedo-9002-12489-14",
     "npc": "Fegyverzet-kereskedő",
     "vendor": "Fegyverzet-kereskedő",
     "vendorNpcVnum": 9002,
@@ -135,7 +207,7 @@ export const recipes: Recipe[] = [
     "goldCost": 1000000
   },
   {
-    "id": "fegyverzet-kereskedo-9002-12209-11",
+    "id": "fegyverzet-kereskedo-9002-12209-15",
     "npc": "Fegyverzet-kereskedő",
     "vendor": "Fegyverzet-kereskedő",
     "vendorNpcVnum": 9002,
@@ -148,7 +220,7 @@ export const recipes: Recipe[] = [
     "goldCost": 1000000
   },
   {
-    "id": "fegyverzet-kereskedo-9002-12629-12",
+    "id": "fegyverzet-kereskedo-9002-12629-16",
     "npc": "Fegyverzet-kereskedő",
     "vendor": "Fegyverzet-kereskedő",
     "vendorNpcVnum": 9002,
@@ -161,7 +233,7 @@ export const recipes: Recipe[] = [
     "goldCost": 1000000
   },
   {
-    "id": "fegyverzet-kereskedo-9002-16009-13",
+    "id": "fegyverzet-kereskedo-9002-16009-17",
     "npc": "Fegyverzet-kereskedő",
     "vendor": "Fegyverzet-kereskedő",
     "vendorNpcVnum": 9002,
@@ -174,7 +246,7 @@ export const recipes: Recipe[] = [
     "goldCost": 750000000
   },
   {
-    "id": "fegyverzet-kereskedo-9002-16109-14",
+    "id": "fegyverzet-kereskedo-9002-16109-18",
     "npc": "Fegyverzet-kereskedő",
     "vendor": "Fegyverzet-kereskedő",
     "vendorNpcVnum": 9002,
@@ -187,7 +259,7 @@ export const recipes: Recipe[] = [
     "goldCost": 750000000
   },
   {
-    "id": "fegyverzet-kereskedo-9002-16120-15",
+    "id": "fegyverzet-kereskedo-9002-16120-19",
     "npc": "Fegyverzet-kereskedő",
     "vendor": "Fegyverzet-kereskedő",
     "vendorNpcVnum": 9002,
@@ -200,7 +272,7 @@ export const recipes: Recipe[] = [
     "goldCost": 750000000
   },
   {
-    "id": "fegyverzet-kereskedo-9002-16140-16",
+    "id": "fegyverzet-kereskedo-9002-16140-20",
     "npc": "Fegyverzet-kereskedő",
     "vendor": "Fegyverzet-kereskedő",
     "vendorNpcVnum": 9002,
@@ -213,7 +285,7 @@ export const recipes: Recipe[] = [
     "goldCost": 750000000
   },
   {
-    "id": "fegyverzet-kereskedo-9002-16089-17",
+    "id": "fegyverzet-kereskedo-9002-16089-21",
     "npc": "Fegyverzet-kereskedő",
     "vendor": "Fegyverzet-kereskedő",
     "vendorNpcVnum": 9002,
@@ -226,7 +298,7 @@ export const recipes: Recipe[] = [
     "goldCost": 750000000
   },
   {
-    "id": "fegyverzet-kereskedo-9002-17089-18",
+    "id": "fegyverzet-kereskedo-9002-17089-22",
     "npc": "Fegyverzet-kereskedő",
     "vendor": "Fegyverzet-kereskedő",
     "vendorNpcVnum": 9002,
@@ -239,7 +311,7 @@ export const recipes: Recipe[] = [
     "goldCost": 750000000
   },
   {
-    "id": "fegyverzet-kereskedo-9002-17100-19",
+    "id": "fegyverzet-kereskedo-9002-17100-23",
     "npc": "Fegyverzet-kereskedő",
     "vendor": "Fegyverzet-kereskedő",
     "vendorNpcVnum": 9002,
@@ -252,7 +324,7 @@ export const recipes: Recipe[] = [
     "goldCost": 750000000
   },
   {
-    "id": "fegyverzet-kereskedo-9002-17200-20",
+    "id": "fegyverzet-kereskedo-9002-17200-24",
     "npc": "Fegyverzet-kereskedő",
     "vendor": "Fegyverzet-kereskedő",
     "vendorNpcVnum": 9002,
@@ -265,7 +337,7 @@ export const recipes: Recipe[] = [
     "goldCost": 750000000
   },
   {
-    "id": "fegyverzet-kereskedo-9002-14160-24",
+    "id": "fegyverzet-kereskedo-9002-14160-28",
     "npc": "Fegyverzet-kereskedő",
     "vendor": "Fegyverzet-kereskedő",
     "vendorNpcVnum": 9002,
@@ -278,7 +350,7 @@ export const recipes: Recipe[] = [
     "goldCost": 750000000
   },
   {
-    "id": "fegyverzet-kereskedo-9002-14200-25",
+    "id": "fegyverzet-kereskedo-9002-14200-29",
     "npc": "Fegyverzet-kereskedő",
     "vendor": "Fegyverzet-kereskedő",
     "vendorNpcVnum": 9002,
@@ -291,7 +363,7 @@ export const recipes: Recipe[] = [
     "goldCost": 750000000
   },
   {
-    "id": "fegyverzet-kereskedo-9002-12280-26",
+    "id": "fegyverzet-kereskedo-9002-12280-30",
     "npc": "Fegyverzet-kereskedő",
     "vendor": "Fegyverzet-kereskedő",
     "vendorNpcVnum": 9002,
@@ -309,7 +381,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "fegyverzet-kereskedo-9002-12400-27",
+    "id": "fegyverzet-kereskedo-9002-12400-31",
     "npc": "Fegyverzet-kereskedő",
     "vendor": "Fegyverzet-kereskedő",
     "vendorNpcVnum": 9002,
@@ -327,7 +399,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "fegyverzet-kereskedo-9002-12680-28",
+    "id": "fegyverzet-kereskedo-9002-12680-32",
     "npc": "Fegyverzet-kereskedő",
     "vendor": "Fegyverzet-kereskedő",
     "vendorNpcVnum": 9002,
@@ -345,7 +417,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "fegyverzet-kereskedo-9002-12540-29",
+    "id": "fegyverzet-kereskedo-9002-12540-33",
     "npc": "Fegyverzet-kereskedő",
     "vendor": "Fegyverzet-kereskedő",
     "vendorNpcVnum": 9002,
@@ -363,7 +435,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "fegyverzet-kereskedo-9002-15410-30",
+    "id": "fegyverzet-kereskedo-9002-15410-34",
     "npc": "Fegyverzet-kereskedő",
     "vendor": "Fegyverzet-kereskedő",
     "vendorNpcVnum": 9002,

@@ -529,25 +529,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "elementalis-kereskedo-szel-60033-30319-29",
-    "npc": "Elementális kereskedő (Szél)",
-    "vendor": "Elementális kereskedő (Szél)",
-    "vendorNpcVnum": 60033,
-    "label": "Elementális kereskedő (Szél) • 30319",
-    "inputs": [
-      {
-        "itemId": 230042,
-        "quantity": 1
-      }
-    ],
-    "output": {
-      "itemId": 30319,
-      "quantity": 5
-    },
-    "goldCost": 0
-  },
-  {
-    "id": "elementalis-kereskedo-szel-60033-30179-30",
+    "id": "elementalis-kereskedo-szel-60033-30179-29",
     "npc": "Elementális kereskedő (Szél)",
     "vendor": "Elementális kereskedő (Szél)",
     "vendorNpcVnum": 60033,
@@ -565,7 +547,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "elementalis-kereskedo-szel-60033-71174-31",
+    "id": "elementalis-kereskedo-szel-60033-71174-30",
     "npc": "Elementális kereskedő (Szél)",
     "vendor": "Elementális kereskedő (Szél)",
     "vendorNpcVnum": 60033,
@@ -583,7 +565,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "elementalis-kereskedo-szel-60033-71123-32",
+    "id": "elementalis-kereskedo-szel-60033-71123-31",
     "npc": "Elementális kereskedő (Szél)",
     "vendor": "Elementális kereskedő (Szél)",
     "vendorNpcVnum": 60033,
@@ -601,7 +583,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "elementalis-kereskedo-szel-60033-71129-33",
+    "id": "elementalis-kereskedo-szel-60033-71129-32",
     "npc": "Elementális kereskedő (Szél)",
     "vendor": "Elementális kereskedő (Szél)",
     "vendorNpcVnum": 60033,
@@ -619,7 +601,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "elementalis-kereskedo-szel-60033-30613-34",
+    "id": "elementalis-kereskedo-szel-60033-30613-33",
     "npc": "Elementális kereskedő (Szél)",
     "vendor": "Elementális kereskedő (Szél)",
     "vendorNpcVnum": 60033,
@@ -637,7 +619,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "elementalis-kereskedo-szel-60033-70303-35",
+    "id": "elementalis-kereskedo-szel-60033-70303-34",
     "npc": "Elementális kereskedő (Szél)",
     "vendor": "Elementális kereskedő (Szél)",
     "vendorNpcVnum": 60033,
@@ -655,7 +637,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "elementalis-kereskedo-szel-60033-240002-36",
+    "id": "elementalis-kereskedo-szel-60033-240002-35",
     "npc": "Elementális kereskedő (Szél)",
     "vendor": "Elementális kereskedő (Szél)",
     "vendorNpcVnum": 60033,
@@ -673,7 +655,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "elementalis-kereskedo-szel-60033-71201-37",
+    "id": "elementalis-kereskedo-szel-60033-71201-36",
     "npc": "Elementális kereskedő (Szél)",
     "vendor": "Elementális kereskedő (Szél)",
     "vendorNpcVnum": 60033,
@@ -691,7 +673,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "elementalis-kereskedo-szel-60033-56013-38",
+    "id": "elementalis-kereskedo-szel-60033-56013-37",
     "npc": "Elementális kereskedő (Szél)",
     "vendor": "Elementális kereskedő (Szél)",
     "vendorNpcVnum": 60033,
@@ -709,7 +691,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "elementalis-kereskedo-szel-60033-250016-39",
+    "id": "elementalis-kereskedo-szel-60033-250016-38",
     "npc": "Elementális kereskedő (Szél)",
     "vendor": "Elementális kereskedő (Szél)",
     "vendorNpcVnum": 60033,
@@ -727,7 +709,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "elementalis-kereskedo-szel-60033-80019-40",
+    "id": "elementalis-kereskedo-szel-60033-80019-39",
     "npc": "Elementális kereskedő (Szél)",
     "vendor": "Elementális kereskedő (Szél)",
     "vendorNpcVnum": 60033,
@@ -745,7 +727,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "elementalis-kereskedo-szel-60033-51001-41",
+    "id": "elementalis-kereskedo-szel-60033-51001-40",
     "npc": "Elementális kereskedő (Szél)",
     "vendor": "Elementális kereskedő (Szél)",
     "vendorNpcVnum": 60033,
@@ -763,7 +745,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "elementalis-kereskedo-szel-60033-250003-42",
+    "id": "elementalis-kereskedo-szel-60033-250003-41",
     "npc": "Elementális kereskedő (Szél)",
     "vendor": "Elementális kereskedő (Szél)",
     "vendorNpcVnum": 60033,
@@ -781,7 +763,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "elementalis-kereskedo-szel-60033-220006-43",
+    "id": "elementalis-kereskedo-szel-60033-220006-42",
     "npc": "Elementális kereskedő (Szél)",
     "vendor": "Elementális kereskedő (Szél)",
     "vendorNpcVnum": 60033,
@@ -799,7 +781,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "elementalis-kereskedo-szel-60033-50255-44",
+    "id": "elementalis-kereskedo-szel-60033-50255-43",
     "npc": "Elementális kereskedő (Szél)",
     "vendor": "Elementális kereskedő (Szél)",
     "vendorNpcVnum": 60033,
@@ -817,7 +799,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "elementalis-kereskedo-szel-60033-28960-45",
+    "id": "elementalis-kereskedo-szel-60033-28960-44",
     "npc": "Elementális kereskedő (Szél)",
     "vendor": "Elementális kereskedő (Szél)",
     "vendorNpcVnum": 60033,
@@ -835,7 +817,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "elementalis-kereskedo-szel-60033-9600-46",
+    "id": "elementalis-kereskedo-szel-60033-9600-45",
     "npc": "Elementális kereskedő (Szél)",
     "vendor": "Elementális kereskedő (Szél)",
     "vendorNpcVnum": 60033,
@@ -853,7 +835,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "elementalis-kereskedo-szel-60033-9830-47",
+    "id": "elementalis-kereskedo-szel-60033-9830-46",
     "npc": "Elementális kereskedő (Szél)",
     "vendor": "Elementális kereskedő (Szél)",
     "vendorNpcVnum": 60033,
@@ -871,7 +853,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "elementalis-kereskedo-szel-60033-10060-48",
+    "id": "elementalis-kereskedo-szel-60033-10060-47",
     "npc": "Elementális kereskedő (Szél)",
     "vendor": "Elementális kereskedő (Szél)",
     "vendorNpcVnum": 60033,
@@ -889,7 +871,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "elementalis-kereskedo-szel-60033-10290-49",
+    "id": "elementalis-kereskedo-szel-60033-10290-48",
     "npc": "Elementális kereskedő (Szél)",
     "vendor": "Elementális kereskedő (Szél)",
     "vendorNpcVnum": 60033,
@@ -907,7 +889,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "elementalis-kereskedo-szel-60033-10520-50",
+    "id": "elementalis-kereskedo-szel-60033-10520-49",
     "npc": "Elementális kereskedő (Szél)",
     "vendor": "Elementális kereskedő (Szél)",
     "vendorNpcVnum": 60033,
@@ -925,7 +907,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "elementalis-kereskedo-szel-60033-10750-51",
+    "id": "elementalis-kereskedo-szel-60033-10750-50",
     "npc": "Elementális kereskedő (Szél)",
     "vendor": "Elementális kereskedő (Szél)",
     "vendorNpcVnum": 60033,
@@ -943,7 +925,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "elementalis-kereskedo-szel-60033-220000-52",
+    "id": "elementalis-kereskedo-szel-60033-220000-51",
     "npc": "Elementális kereskedő (Szél)",
     "vendor": "Elementális kereskedő (Szél)",
     "vendorNpcVnum": 60033,
@@ -961,7 +943,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "elementalis-kereskedo-szel-60033-220001-53",
+    "id": "elementalis-kereskedo-szel-60033-220001-52",
     "npc": "Elementális kereskedő (Szél)",
     "vendor": "Elementális kereskedő (Szél)",
     "vendorNpcVnum": 60033,
@@ -979,7 +961,7 @@ export const recipes: Recipe[] = [
     "goldCost": 0
   },
   {
-    "id": "elementalis-kereskedo-szel-60033-240000-54",
+    "id": "elementalis-kereskedo-szel-60033-240000-53",
     "npc": "Elementális kereskedő (Szél)",
     "vendor": "Elementális kereskedő (Szél)",
     "vendorNpcVnum": 60033,

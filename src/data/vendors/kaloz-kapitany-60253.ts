@@ -85,7 +85,7 @@ export const recipes: Recipe[] = [
     "inputs": [
       {
         "itemId": 230079,
-        "quantity": 2
+        "quantity": 1
       }
     ],
     "output": {
@@ -103,12 +103,12 @@ export const recipes: Recipe[] = [
     "inputs": [
       {
         "itemId": 230079,
-        "quantity": 2
+        "quantity": 1
       }
     ],
     "output": {
       "itemId": 71084,
-      "quantity": 200
+      "quantity": 1000
     },
     "goldCost": 10000000
   },
@@ -126,7 +126,7 @@ export const recipes: Recipe[] = [
     ],
     "output": {
       "itemId": 80019,
-      "quantity": 10
+      "quantity": 100
     },
     "goldCost": 10000000
   },
@@ -139,12 +139,12 @@ export const recipes: Recipe[] = [
     "inputs": [
       {
         "itemId": 230079,
-        "quantity": 3
+        "quantity": 20
       }
     ],
     "output": {
       "itemId": 30524,
-      "quantity": 1
+      "quantity": 15
     },
     "goldCost": 10000000
   },
@@ -157,12 +157,12 @@ export const recipes: Recipe[] = [
     "inputs": [
       {
         "itemId": 230079,
-        "quantity": 3
+        "quantity": 20
       }
     ],
     "output": {
       "itemId": 30525,
-      "quantity": 1
+      "quantity": 15
     },
     "goldCost": 10000000
   },
@@ -175,12 +175,12 @@ export const recipes: Recipe[] = [
     "inputs": [
       {
         "itemId": 230079,
-        "quantity": 3
+        "quantity": 20
       }
     ],
     "output": {
       "itemId": 230000,
-      "quantity": 1
+      "quantity": 15
     },
     "goldCost": 10000000
   },
@@ -193,7 +193,7 @@ export const recipes: Recipe[] = [
     "inputs": [
       {
         "itemId": 230079,
-        "quantity": 3
+        "quantity": 2
       }
     ],
     "output": {
@@ -211,7 +211,7 @@ export const recipes: Recipe[] = [
     "inputs": [
       {
         "itemId": 230079,
-        "quantity": 5
+        "quantity": 4
       }
     ],
     "output": {
@@ -229,7 +229,7 @@ export const recipes: Recipe[] = [
     "inputs": [
       {
         "itemId": 230079,
-        "quantity": 5
+        "quantity": 2
       }
     ],
     "output": {
@@ -247,7 +247,7 @@ export const recipes: Recipe[] = [
     "inputs": [
       {
         "itemId": 230079,
-        "quantity": 10
+        "quantity": 5
       }
     ],
     "output": {
@@ -265,7 +265,7 @@ export const recipes: Recipe[] = [
     "inputs": [
       {
         "itemId": 230079,
-        "quantity": 2
+        "quantity": 1
       }
     ],
     "output": {
@@ -283,12 +283,12 @@ export const recipes: Recipe[] = [
     "inputs": [
       {
         "itemId": 230079,
-        "quantity": 2
+        "quantity": 1
       }
     ],
     "output": {
       "itemId": 220000,
-      "quantity": 5
+      "quantity": 10
     },
     "goldCost": 10000000
   },
@@ -301,13 +301,31 @@ export const recipes: Recipe[] = [
     "inputs": [
       {
         "itemId": 230079,
-        "quantity": 2
+        "quantity": 1
       }
     ],
     "output": {
       "itemId": 220001,
-      "quantity": 5
+      "quantity": 10
     },
     "goldCost": 10000000
+  },
+  {
+    "id": "kaloz-kapitany-60253-240207-18",
+    "npc": "Kalóz Kapitány",
+    "vendor": "Kalóz Kapitány",
+    "vendorNpcVnum": 60253,
+    "label": "Kalóz Kapitány • 240207",
+    "inputs": [
+      {
+        "itemId": 240000,
+        "quantity": 3
+      }
+    ],
+    "output": {
+      "itemId": 240207,
+      "quantity": 1
+    },
+    "goldCost": 100000000
   }
 ];

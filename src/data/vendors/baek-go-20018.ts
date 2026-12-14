@@ -851,11 +851,11 @@ export const recipes: Recipe[] = [
     "inputs": [
       {
         "itemId": 230066,
-        "quantity": 5
+        "quantity": 30
       },
       {
         "itemId": 230070,
-        "quantity": 10
+        "quantity": 50
       },
       {
         "itemId": 220006,
@@ -925,7 +925,7 @@ export const recipes: Recipe[] = [
       },
       {
         "itemId": 230102,
-        "quantity": 5
+        "quantity": 3
       }
     ],
     "output": {
@@ -947,7 +947,7 @@ export const recipes: Recipe[] = [
       },
       {
         "itemId": 230102,
-        "quantity": 5
+        "quantity": 3
       }
     ],
     "output": {
@@ -969,7 +969,7 @@ export const recipes: Recipe[] = [
       },
       {
         "itemId": 230102,
-        "quantity": 5
+        "quantity": 3
       }
     ],
     "output": {
@@ -991,7 +991,7 @@ export const recipes: Recipe[] = [
       },
       {
         "itemId": 230102,
-        "quantity": 5
+        "quantity": 3
       },
       {
         "itemId": 230012,
