@@ -1,18 +1,13 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { withWiki } from "./wiki.mjs";
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
-const rootDir = path.resolve(__dirname, "..");
+const rootDir = path.resolve(import.meta.dirname, "..");
 const rawOutputDir = path.join(rootDir, "data");
 const itemsJsonPath = path.join(rawOutputDir, "items.json");
 const byTypeOutputDir = path.join(rootDir, "src", "data", "items", "byType");
 const itemsIndexPath = path.join(rootDir, "src", "data", "items.ts");
-
-function getItemType(item) {
-  return String(item?.type || "ITEM_NONE");
-}
 
 function createTypeFileContent(typeName, items) {
   return `import type { Item } from "../../../types/domain";
@@ -48,7 +43,7 @@ async function writeItemsByType(items) {
   const itemsByType = new Map();
 
   for (const item of items) {
-    const typeName = getItemType(item);
+    const typeName = item.type;
     const currentItems = itemsByType.get(typeName) ?? [];
     currentItems.push(item);
     itemsByType.set(typeName, currentItems);
@@ -77,37 +72,25 @@ async function writeItemsByType(items) {
   );
 }
 
-async function downloadItems() {
-  const url = `https://wiki.venor2.hu/api/items?locale=hu`;
-  const headers = {
-    accept: "*/*",
-    "accept-language": "hu-HU,hu;q=0.9,en-US;q=0.8,en;q=0.7,de;q=0.6",
-    "if-none-match": 'W/"1b655f-bdOhIEBTUvA4ntxIk5z3jP8HUW4"',
-    priority: "u=1, i",
-    referer: "https://wiki.venor2.hu/",
-    "sec-ch-ua":
-      '"Chromium";v="152", "Not?A_Brand";v="24", "Google Chrome";v="152"',
-    "sec-ch-ua-mobile": "?0",
-    "sec-ch-ua-platform": '"macOS"',
-    "sec-fetch-dest": "empty",
-    "sec-fetch-mode": "cors",
-    "sec-fetch-site": "same-origin",
-    "user-agent":
-      "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",
-  };
-
-  const response = await fetch(url, { headers });
-
-  if (!response.ok) {
-    throw new Error(`Failed to fetch items: ${response.status}`);
+export function validateItems(items) {
+  if (
+    !Array.isArray(items) ||
+    !items.length ||
+    !items.every(
+      (item) =>
+        Number.isInteger(item?.vnum) &&
+        typeof item.name === "string" &&
+        typeof item.locale_name === "string" &&
+        typeof item.type === "string" &&
+        /^ITEM_\w+$/.test(item.type),
+    )
+  ) {
+    throw new TypeError("Expected a non-empty list of wiki items with valid types");
   }
+}
 
-  const items = await response.json();
-
-  if (!Array.isArray(items)) {
-    throw new TypeError("Expected wiki items endpoint to return an array");
-  }
-
+export async function generateItems(items) {
+  validateItems(items);
   await fs.mkdir(rawOutputDir, { recursive: true });
   await fs.writeFile(itemsJsonPath, JSON.stringify(items, null, 2));
 
@@ -116,7 +99,6 @@ async function downloadItems() {
   await writeItemsByType(items);
 }
 
-downloadItems().catch((error) => {
-  console.error(error);
-  process.exitCode = 1;
-});
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  await withWiki(["items"], ({ items }) => generateItems(items));
+}

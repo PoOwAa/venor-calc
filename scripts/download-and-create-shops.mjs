@@ -1,10 +1,9 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { withWiki } from "./wiki.mjs";
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
-const rootDir = path.resolve(__dirname, "..");
+const rootDir = path.resolve(import.meta.dirname, "..");
 const rawOutputDir = path.join(rootDir, "data");
 const shopsJsonPath = path.join(rawOutputDir, "shops.json");
 const vendorsDir = path.join(rootDir, "src", "data", "vendors");
@@ -155,36 +154,40 @@ async function writeVendorRecipes(shops) {
   console.log(`Regenerated ${vendors.length} vendor files in ${vendorsDir}`);
 }
 
-async function downloadShops() {
-  const url = "https://wiki.venor2.hu/api/shops?locale=hu";
-  const headers = {
-    accept: "*/*",
-    "accept-language": "hu-HU,hu;q=0.9,en-US;q=0.8,en;q=0.7,de;q=0.6",
-    priority: "u=1, i",
-    referer: "https://wiki.venor2.hu/npc-shops",
-    "sec-ch-ua":
-      '"Chromium";v="152", "Not?A_Brand";v="24", "Google Chrome";v="152"',
-    "sec-ch-ua-mobile": "?0",
-    "sec-ch-ua-platform": '"macOS"',
-    "sec-fetch-dest": "empty",
-    "sec-fetch-mode": "cors",
-    "sec-fetch-site": "same-origin",
-    "user-agent":
-      "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",
-  };
+function isValidOffer(offer) {
+  return (
+    Number.isInteger(offer?.item_vnum) &&
+    Number.isInteger(offer.count) &&
+    offer.count > 0 &&
+    Array.isArray(offer.prices) &&
+    offer.prices.length > 0 &&
+    offer.prices.every(
+      (price) =>
+        Number.isInteger(price?.price_type) &&
+        Number.isFinite(price.amount) &&
+        Number.isInteger(price.price_vnum),
+    )
+  );
+}
 
-  const response = await fetch(url, { headers });
-
-  if (!response.ok) {
-    throw new Error(`Failed to fetch shops: ${response.status}`);
+export function validateShops(shops) {
+  if (
+    !Array.isArray(shops) ||
+    !shops.length ||
+    !shops.every(
+      (shop) =>
+        Number.isInteger(shop?.npc_vnum) &&
+        typeof shop.npc_name === "string" &&
+        Array.isArray(shop.offers) &&
+        shop.offers.every(isValidOffer),
+    )
+  ) {
+    throw new TypeError("Expected a non-empty list of wiki shops with offers");
   }
+}
 
-  const shops = await response.json();
-
-  if (!Array.isArray(shops)) {
-    throw new TypeError("Expected wiki shops endpoint to return an array");
-  }
-
+export async function generateShops(shops) {
+  validateShops(shops);
   await fs.mkdir(rawOutputDir, { recursive: true });
   await fs.writeFile(shopsJsonPath, JSON.stringify(shops, null, 2));
 
@@ -193,7 +196,6 @@ async function downloadShops() {
   await writeVendorRecipes(shops);
 }
 
-downloadShops().catch((error) => {
-  console.error(error);
-  process.exitCode = 1;
-});
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  await withWiki(["shops"], ({ shops }) => generateShops(shops));
+}

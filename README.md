@@ -26,6 +26,32 @@ Build:
 npm run build
 ```
 
+## A wiki adatainak frissítése
+
+A generáláshoz telepített Google Chrome szükséges. A `playwright-core` az
+`npm install` során települ. A fejlesztéshez és a buildhez elegendők a
+projektben lévő adatok.
+
+```bash
+npm run generate:all
+```
+
+A parancs külön, ideiglenes Chrome-munkamenetben nyitja meg az NPC-boltok
+oldalát, és a wiki magyar API-válaszait használja. Az azonos ikonokat csak
+egyszer tölti le, az elavult képeket tartalom alapján frissíti. A teljes
+futtatás a letöltések ellenőrzése után írja felül a korábbi adatokat.
+Külön is futtatható a `generate:items`, a `generate:shops` és a `generate:icons`.
+
+Ha van saját proxyd, a `VENOR_WIKI_PROXY` változóval csak a generátor
+böngészőjéhez állíthatod be. Az alábbi példa egy már futó helyi proxyt használ.
+
+```bash
+VENOR_WIKI_PROXY=http://127.0.0.1:8080 npm run generate:all
+```
+
+A generátor hálózat nélküli tesztjei a `node --test scripts/generators.test.mjs`
+paranccsal futnak.
+
 ## GitHub Pages
 
 1. Hozz létre egy `venor-calc` repositoryt.

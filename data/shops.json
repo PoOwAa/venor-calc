@@ -2751,12 +2751,12 @@
         "prices": [
           {
             "price_type": 3,
-            "amount": 5,
+            "amount": 3,
             "price_vnum": 30618
           },
           {
             "price_type": 3,
-            "amount": 1000,
+            "amount": 500,
             "price_vnum": 230012
           },
           {
@@ -2773,12 +2773,12 @@
         "prices": [
           {
             "price_type": 3,
-            "amount": 5,
+            "amount": 3,
             "price_vnum": 30618
           },
           {
             "price_type": 3,
-            "amount": 1000,
+            "amount": 500,
             "price_vnum": 230012
           },
           {

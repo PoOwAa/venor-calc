@@ -10,7 +10,7 @@
     "generate:items": "node scripts/download-and-create-items.mjs",
     "generate:shops": "node scripts/download-and-create-shops.mjs",
     "generate:icons": "node scripts/download-icons.mjs",
-    "generate:all": "npm run generate:items && npm run generate:shops && npm run generate:icons"
+    "generate:all": "node scripts/generate-all.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.112.4",
@@ -24,6 +24,7 @@
   "devDependencies": {
     "@types/react": "latest",
     "@types/react-dom": "latest",
+    "playwright-core": "^1.65.2",
     "supabase": "^2.115.0"
   }
 }
